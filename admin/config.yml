@@ -1,0 +1,56 @@
+# Szerkesztőfelület beállításai (Sveltia CMS)
+# Belépés: dalocska.hu/admin → „Sign in with Token” (GitHub-kulccsal)
+backend:
+  name: github
+  repo: dalocska85/dalocska-web
+  branch: main
+
+media_folder: img
+public_folder: /img
+
+# Feltöltéskor a képeket automatikusan webre kicsinyíti (max. 1600 px, WebP)
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 1600
+          height: 1600
+
+locale: hu
+
+collections:
+  - name: oldal
+    label: Weboldal
+    files:
+      - name: tartalom
+        label: Portfólió és referenciák
+        file: data/tartalom.json
+        fields:
+          - name: galeria
+            label: Portfólió képei
+            label_singular: kép
+            hint: "A sorrend számít: az első 12 kép jelenik meg először. Húzással rendezheted."
+            widget: list
+            summary: "{{fields.kategoria}} – {{fields.kep}}"
+            fields:
+              - { name: kep, label: Kép, widget: image }
+              - name: kategoria
+                label: Kategória
+                widget: select
+                options:
+                  - { label: Portré, value: portre }
+                  - { label: Lifestyle, value: divat }
+                  - { label: Brand, value: brand }
+                  - { label: Gasztro & Hospitality, value: gasztro }
+                  - { label: Events, value: event }
+          - name: ugyfelek
+            label: Akikkel dolgoztam
+            label_singular: ügyfél
+            widget: list
+            summary: "{{fields.nev}}"
+            fields:
+              - { name: nev, label: Név, widget: string }
+              - { name: logo, label: Logó (nem kötelező), widget: image, required: false, hint: "Ha van logó, a név helyett az jelenik meg." }

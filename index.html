@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dalocska Photography</title>
+<meta name="description" content="Kiss Lenke Dalocska – portré, lifestyle & brand, gasztro & hospitality fotózás és videó.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+/* VOICE: csendes, elegáns, sok levegő – egy fotós saját kiállítása
+   IDEA: kiállítási katalógus / fotókönyv: nagy képek, finom feliratok, ritka szöveg
+   PICTURE: nyitó triptichon – portré, gasztro, lifestyle egymás mellett
+   COLOUR and TYPE: meleg papírfehér, mély eszpresszó sáv, egyetlen paradicsompiros pont; Bodoni Moda + Jost
+   LAYOUT: középre zárt név, alatta háromkép-sor; szolgáltatások váltakozó kép-szöveg sorokban */
+:root{color-scheme:light dark;
+--bg:light-dark(#ebe9e6,#161515);--ink:light-dark(#221d1a,#ece6de);--soft:light-dark(#65615c,#a6a19b);
+--line:light-dark(#d5d2cd,#2c2a28);--deep:#1b1a19;--deepink:#efe8df;--acc:light-dark(#8b6a4f,#c2a084);--card:light-dark(#dfdcd7,#201f1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:clamp(26px,2.6vw,34px)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,9vw,128px) 0}
+.lede{font-size:clamp(17px,1.4vw,19px);color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.7em;min-height:46px;padding:0 26px;border:1px solid currentColor;background:none;color:inherit;font:400 15px Jost,sans-serif;letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--bg)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.solid:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+/* fejléc */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.logo b{font:400 26px "Bodoni Moda",serif}
+.logo small{font-size:12px;color:var(--soft);margin-top:5px}
+.menu{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px);font-size:15px}
+.menu a{text-decoration:none;padding:10px 0;position:relative}
+.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:1px;background:currentColor;transition:right .3s}
+.menu a:hover::after{right:0}
+.lang{display:flex;border:1px solid var(--line)}
+.lang button{background:none;border:0;color:var(--soft);font:400 13px Jost,sans-serif;width:40px;height:34px;cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--ink);background:var(--card)}
+.burger{display:none;background:none;border:0;color:inherit;width:44px;height:44px;font-size:22px;cursor:pointer}
+
+/* nyitó */
+.hero{padding:clamp(40px,6vw,84px) 0 0;text-align:center}
+.hero .kicker{font-size:15px;color:var(--soft);margin:0 0 18px}
+.hero h1{font-size:clamp(40px,7vw,96px);line-height:1}
+.hero h1 em{font-style:italic}
+.hero p.lede{margin:22px auto 0}
+.trip{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:clamp(8px,1.4vw,18px);margin-top:clamp(36px,5vw,64px);align-items:end}
+.trip figure{margin:0;overflow:hidden;aspect-ratio:2/3}
+.trip figure:nth-child(1),.trip figure:nth-child(3){aspect-ratio:3/4}
+.trip img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.trip figure:hover img{transform:scale(1.04)}
+.cap{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:10px;text-align:left}
+
+/* bemutatkozás */
+.intro{display:grid;grid-template-columns:1fr minmax(0,560px);gap:clamp(28px,4vw,56px) clamp(28px,6vw,96px);align-items:end}
+.statement{grid-column:1/-1;font-size:clamp(44px,7.2vw,104px);line-height:.98;letter-spacing:-.01em}
+.statement span{display:block}
+.statement .l1 em{font-style:italic}
+.statement .l2{padding-left:clamp(0px,12vw,180px);font-style:italic;font-size:.62em;color:var(--soft);margin-top:.18em}
+.statement .amp{font-weight:400;font-style:italic;color:light-dark(#8b6a4f,#c2a084);font-size:1.35em;line-height:0;vertical-align:-.08em;margin:0 .04em}
+.intro>div{grid-column:2;border-top:1px solid var(--line);padding-top:22px}
+.intro p{margin:0 0 1em}
+
+/* szolgáltatások */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);align-items:center;padding:clamp(36px,5vw,64px) 0;border-top:1px solid var(--line)}
+.svc:nth-child(even) .ph{order:2}
+.svc .ph{aspect-ratio:4/5;overflow:hidden}
+.svc .no{font:italic 400 20px "Bodoni Moda",serif;color:var(--acc)}
+.svc h3{margin:8px 0 18px}
+.svc p{margin:0 0 1.1em;color:var(--soft)}
+.svc ul{margin:0 0 1.6em;padding:0;list-style:none;columns:2;column-gap:24px;font-size:15px}
+.svc li{padding:5px 0 5px 18px;position:relative;break-inside:avoid}
+.svc li::before{content:"";position:absolute;left:0;top:15px;width:8px;height:1px;background:var(--acc)}
+
+/* portfólió */
+.dark{background:var(--deep);color:var(--deepink)}
+.dark .lede{color:#b5aaa0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{background:none;border:1px solid #4a423c;color:#cfc6bc;font:400 14px Jost,sans-serif;padding:0 16px;min-height:40px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--deepink);color:var(--deep);border-color:var(--deepink)}
+.grid{columns:3 280px;column-gap:14px}
+.grid button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:none;cursor:zoom-in;break-inside:avoid;position:relative;overflow:hidden}
+.grid button img{height:auto;transition:transform .9s,opacity .4s}
+.grid button:hover img{transform:scale(1.03)}
+.grid button span{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;opacity:0;transition:opacity .3s;text-shadow:0 1px 8px #0008}
+.grid button:hover span,.grid button:focus-visible span{opacity:1}
+.grid button[hidden]{display:none}
+.morewrap{text-align:center;margin-top:28px}.morewrap .btn{color:var(--deepink)}.morewrap .btn:hover{background:var(--deepink);color:var(--deep)}#more[hidden]{display:none}
+.lb{position:fixed;inset:0;z-index:50;background:#0f0c0bf2;display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{width:auto;height:auto;max-width:88vw;max-height:86vh;object-fit:contain}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:30px;width:56px;height:56px;cursor:pointer}
+.lb .x{top:12px;right:12px}.lb .pv{left:8px;top:50%;translate:0 -50%}.lb .nx{right:8px;top:50%;translate:0 -50%}
+
+/* rólam */
+.about{display:grid;grid-template-columns:.85fr 1fr;gap:clamp(28px,6vw,96px);align-items:center}
+.about .ph{aspect-ratio:2/3;overflow:hidden;max-height:820px}
+.about blockquote{margin:0 0 24px;font:italic 400 clamp(22px,2.2vw,28px)/1.35 "Bodoni Moda",serif}
+.about p{color:var(--soft);margin:0 0 1em}
+
+/* ügyfelek */
+.clients{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px clamp(24px,5vw,64px)}
+.clients span{font:400 clamp(19px,2vw,24px) "Bodoni Moda",serif;color:var(--soft)}
+.clients .cl{display:contents}.clients img{height:34px;width:auto;object-fit:contain;filter:grayscale(1);opacity:.75}
+.clients small{width:100%;text-align:center;font-size:13px;color:var(--soft)}
+
+/* kapcsolat */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(28px,6vw,96px)}
+.contact dl{margin:28px 0 0;font-size:16px}
+.contact dt{color:var(--soft);font-size:13px;margin-top:16px}
+.contact dd{margin:2px 0 0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--soft)}
+label.full{grid-column:1/-1}
+input,select,textarea{font:300 16px Jost,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid color-mix(in srgb,var(--ink) 35%,transparent);padding:10px 2px;min-height:46px;border-radius:0}
+select option{color:#222}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--acc)}
+.sent{grid-column:1/-1;margin:0;font-size:15px;color:var(--acc)}
+footer{padding:36px 0 44px;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+.rv{opacity:0;translate:0 24px;transition:opacity .9s,translate .9s}
+.rv.in{opacity:1;translate:0 0}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;translate:none;transition:none}html{scroll-behavior:auto}*{transition:none!important}}
+
+@media(max-width:880px){
+ .intro>div{grid-column:1}
+ .burger{display:block}
+ .menu{position:fixed;inset:68px 0 auto 0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:16px max(5vw,18px) 26px;gap:4px;border-bottom:1px solid var(--line);display:none}
+ .menu.open{display:flex}
+ .menu a{font-size:19px}
+ .intro,.svc,.about,.contact{grid-template-columns:1fr}
+ .svc:nth-child(even) .ph{order:0}
+}
+@media(max-width:600px){
+ .trip{grid-template-columns:1fr 1fr}
+ .trip figure:nth-child(2){grid-column:1/-1;order:-1;aspect-ratio:4/5}
+ .cap{flex-direction:column;gap:2px}
+ form{grid-template-columns:1fr}
+ .svc ul{columns:1}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top"><b>Dalocska</b><small>Kiss Lenke · Photography</small></a>
+  <nav class="menu" id="menu">
+   <a href="#szolgaltatasok" data-en="Services">Szolgáltatások</a>
+   <a href="#portfolio" data-en="Portfolio">Portfólió</a>
+   <a href="#rolam" data-en="About">Rólam</a>
+   <a href="#kapcsolat" data-en="Contact">Kapcsolat</a>
+   <div class="lang" role="group" aria-label="Nyelv / Language">
+    <button type="button" data-l="hu" aria-pressed="true">HU</button>
+    <button type="button" data-l="en" aria-pressed="false">EN</button>
+   </div>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menü" aria-expanded="false" aria-controls="menu">☰</button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+ <p class="kicker" data-en="Portrait · Lifestyle &amp; Brand · Food &amp; Hospitality · Video">Portré · Lifestyle &amp; Brand · Gasztro &amp; Hospitality · Videó</p>
+ <h1 data-en="Atmosphere, <em>natural</em> presence.">Hangulat, <em>természetes</em> jelenlét.</h1>
+ <p class="lede" data-en="Photographs and video for people, brands and places – with character, honesty and an eye for the details that tell the story.">Fotók és videók embereknek, márkáknak és helyeknek – karakterrel, őszintén, és a részletekre figyelve, amelyek elmesélik a történetet.</p>
+ <div class="trip">
+  <figure class="rv"><img src="img/kimono.jpg" alt="Nő csíkos kimonóban, napfényben" fetchpriority="high"></figure>
+  <figure class="rv"><img src="img/portre-szemuveg.jpg" alt="Portré egy vörös hajú, szemüveges nőről" fetchpriority="high"></figure>
+  <figure class="rv"><img src="img/kucsmagomba.jpg" alt="Séf tálal egy kucsmagombás fogást" fetchpriority="high"></figure>
+ </div>
+ <div class="cap"><span data-en="Lifestyle &amp; Brand">Lifestyle &amp; Brand</span><span data-en="Portrait">Portré</span><span data-en="Food &amp; Hospitality">Gasztro &amp; Hospitality</span></div>
+</section>
+
+<section class="band">
+ <div class="wrap intro">
+  <h2 class="rv statement" data-en='<span class="l1">Visual <em>stories</em></span><span class="l2">for people <b class="amp">&amp;</b> brands</span>'><span class="l1">Vizuális <em>történetek</em></span><span class="l2">embereknek <b class="amp">&amp;</b> márkáknak</span></h2>
+  <div class="rv">
+   <p class="lede" data-en="I create natural, characterful images for people, brands, businesses and creative projects – of people, places and products, from everyday moments to campaigns.">Embereknek, márkáknak, vállalkozásoknak és kreatív projekteknek készítek természetes, karakteres képeket – emberekről, helyekről és termékekről, a mindennapi pillanatoktól a kampányokig.</p>
+   <p class="lede" data-en="My goal is a coherent, recognisable visual world – images that feel like you.">A célom egy egységes, felismerhető vizuális világ: olyan képek, amelyek tényleg rólad szólnak.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="szolgaltatasok" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><h2 data-en="Services">Szolgáltatások</h2><p class="lede" style="margin:0" data-en="Photography and video for people, brands and venues.">Fotózás és videós tartalomkészítés embereknek, márkáknak és vendéglátóhelyeknek.</p></div>
+  <div id="svcs">
+   <article class="svc rv">
+    <div class="ph"><img src="img/portre-kapucni.jpg" alt="Portré egy vörös hajú nőről mintás kabátban" loading="lazy"></div>
+    <div><span class="no" data-en="Portrait">Portré</span>
+     <h3 data-en="Portraits that feel like you">Portrék, amelyek rólad szólnak</h3>
+     <p data-en="Relaxed, natural portraits – no stiff poses, just you, in good light and good company. For yourself, as a gift, or to capture a chapter of your life. We can shoot outdoors, at your home or in a studio.">Laza, természetes portrék, merev beállítások nélkül – csak te, jó fényben, jó hangulatban. Magadnak, ajándékba, vagy egy életszakasz megörökítésére. Fotózhatunk szabadban, otthonodban vagy stúdióban.</p>
+     <a class="btn" href="#kapcsolat" data-s="portre" data-en="Request a quote">Kérj ajánlatot</a></div>
+   </article>
+   <article class="svc rv">
+    <div class="ph"><img src="img/edinas-muhely.jpg" alt="Edinas Paper alkotó munka közben" loading="lazy"></div>
+    <div><span class="no">Lifestyle &amp; Brand</span>
+     <h3 data-en="Images with a brand's own character">Képek egy márka saját karakterével</h3>
+     <p data-en="For brands, fashion and lifestyle projects, designers and businesses: natural, atmospheric images of your products, your space, your team and the way you work. For campaigns, your website and social media.">Márkáknak, divat- és lifestyle projekteknek, designereknek és vállalkozásoknak: természetes, hangulatos képek a termékeidről, a teredről, a csapatodról és arról, ahogyan dolgoztok. Kampányokhoz, weboldalra és social media felületekre.</p>
+     <ul><li data-en="Fashion &amp; lookbook">Divat &amp; lookbook</li><li data-en="Products">Termékfotó</li><li data-en="Team &amp; workplace">Csapat &amp; munkakörnyezet</li><li data-en="Personal brand">Személyes márka</li></ul>
+     <a class="btn" href="#kapcsolat" data-s="brand" data-en="Request a quote">Kérj ajánlatot</a></div>
+   </article>
+   <article class="svc rv">
+    <div class="ph"><img src="img/vibe-terem.jpg" alt="Étterem belső tere ellenfényben" loading="lazy"></div>
+    <div><span class="no">Gasztro &amp; Hospitality</span>
+     <h3 data-en="The taste and atmosphere of a place">Egy hely íze és hangulata</h3>
+     <p data-en="Restaurants, hotels, bars and cafés. Beyond the dishes, I capture the atmosphere, the interior and the people – images that show the unique world of a place and make guests want to come in.">Éttermek, hotelek, bárok és kávézók fotózása. Az ételek mellett a hely atmoszférája, enteriőrje és az emberek is fontos szerepet kapnak – olyan képek, amelyek megmutatják egy hely egyedi világát, és kedvet adnak a betéréshez.</p>
+     <ul><li data-en="Food &amp; drinks">Ételek &amp; italok</li><li data-en="Interior &amp; exterior">Enteriőr &amp; exteriőr</li><li data-en="Kitchen &amp; team">Konyha &amp; csapat</li><li data-en="Menu &amp; social">Étlap &amp; social media</li></ul>
+     <a class="btn" href="#kapcsolat" data-s="gasztro" data-en="Request a quote">Kérj ajánlatot</a></div>
+   </article>
+   <article class="svc rv">
+    <div class="ph"><img src="img/borvacsora-pult.jpg" alt="Házigazda egy borvacsorán az Osteria Pomodoróban" loading="lazy"></div>
+    <div><span class="no">Events</span>
+     <h3 data-en="The moments – and the mood around them">A pillanatok – és a hangulat körülöttük</h3>
+     <p data-en="Corporate events, festivals, workshops, openings, conferences, brand and food events. Alongside the key moments, I capture the atmosphere, the details and the real character of the event.">Céges rendezvények, fesztiválok, workshopok, megnyitók, konferenciák, brand- és gasztroesemények dokumentálása. A fontos pillanatok mellett a hangulatot, a részleteket és az esemény valódi karakterét is megörökítem.</p>
+     <a class="btn" href="#kapcsolat" data-s="event" data-en="Request a quote">Kérj ajánlatot</a></div>
+   </article>
+   <article class="svc rv">
+    <div class="ph"><img src="img/pisztacia.jpg" alt="Pisztácia hullik egy pizzára" loading="lazy"></div>
+    <div><span class="no" data-en="Video &amp; Social Content">Videó &amp; Social Content</span>
+     <h3 data-en="Stories in motion">Történetek mozgásban</h3>
+     <p data-en="From short Reels and social content to campaign films. I work on video projects together with my husband, Robi Dálnoki – from concept through the shoot to the final edit.">Rövid Reels és social media tartalmaktól a kampányvideókig. A videós munkákban férjemmel, Dálnoki Robival dolgozom együtt, a koncepciótól a forgatáson át a vágásig.</p>
+     <ul><li data-en="Reels &amp; short videos">Reels &amp; rövid videók</li><li data-en="Brand &amp; campaign films">Brand- és kampányvideók</li><li data-en="Event films">Rendezvényvideók</li><li data-en="Social content packages">Social tartalomcsomagok</li></ul>
+     <a class="btn" href="#kapcsolat" data-s="video" data-en="Request a quote">Kérj ajánlatot</a></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="portfolio">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-en="Portfolio">Portfólió</h2>
+   <div class="filters" role="group" aria-label="Szűrés">
+    <button type="button" data-f="all" aria-pressed="true" data-en="All">Mind</button>
+    <button type="button" data-f="portre" aria-pressed="false" data-en="Portrait">Portré</button>
+    <button type="button" data-f="divat" aria-pressed="false">Lifestyle</button>
+    <button type="button" data-f="brand" aria-pressed="false">Brand</button>
+    <button type="button" data-f="gasztro" aria-pressed="false">Gasztro &amp; Hospitality</button>
+    <button type="button" data-f="event" aria-pressed="false">Events</button>
+   </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="morewrap"><button type="button" class="btn" id="more" data-en="Show more">Több kép</button></div>
+ </div>
+</section>
+
+<section class="band" id="rolam">
+ <div class="wrap about">
+  <div class="ph rv"><img src="img/rolam.jpg" alt="Kiss Lenke Dalocska fényképezőgéppel" loading="lazy"></div>
+  <div class="rv">
+   <h2 style="margin-bottom:24px" data-en="Behind the camera">A fényképezőgép mögött</h2>
+   <blockquote data-en="I look for a brand's character in natural moments, in details and in real stories.">A természetes pillanatokban, a részletekben és a valódi történetekben keresem egy márka karakterét.</blockquote>
+   <p data-en="I have worked in the visual field for more than a decade. My background in graphic art shapes the way I see: art, design and museums have always been close to me, and I bring that perspective to photography. I don't just want to take pictures – I want to create images with character.">Több mint egy évtizede dolgozom a vizuális szakmában. Grafikusművészi hátterem erősen meghatározza a gondolkodásomat: a művészet, a design és a múzeumok világa mindig is közel álltak hozzám, és ezt a szemléletet a fotózásban is magammal viszem. Nem egyszerűen képeket szeretnék készíteni, hanem olyan vizuális anyagokat, amelyeknek karakterük van.</p>
+   <p data-en="I love working with brands, businesses and creative people who make something and want to show it through their own world – especially in food, fashion and lifestyle. I like to step behind the scenes and show what might not be visible from the outside.">Leginkább olyan márkákkal, vállalkozásokkal és kreatív emberekkel szeretek dolgozni, akik valamit létrehoznak, és ezt a saját világukon keresztül szeretnék megmutatni – különösen a gasztronómia, a divat és a lifestyle világában. Szeretek belépni a kulisszák mögé, és képekben megmutatni azt, ami kívülről talán nem látható.</p>
+   <p data-en="Video projects are a joint effort with my husband, Robi Dálnoki: he leads filming and editing, I take care of the concept and the visual direction.">A videós projekteket férjemmel, Dálnoki Robival közösen készítjük: Robi a filmes munkáért és a vágásért felel, én a koncepcióért és a vizuális megvalósításért.</p>
+   <a class="btn solid" href="#kapcsolat" data-en="Write to me">Írj nekem</a>
+  </div>
+ </div>
+</section>
+
+<div class="wrap">
+ <div class="clients rv">
+  <small data-en="Clients I have worked with">Akikkel dolgoztam</small>
+  <div class="cl" id="cl"></div>
+ </div>
+</div>
+
+<section class="band" id="kapcsolat">
+ <div class="wrap contact">
+  <div class="rv">
+   <h2 data-en="Have an idea?">Van egy elképzelésed?</h2>
+   <p class="lede" style="margin-top:18px" data-en="Tell me about it and let's see how we can bring it to life in pictures. I usually reply within two working days.">Mesélj róla, és nézzük meg együtt, hogyan lehet képekben megvalósítani. Általában két munkanapon belül válaszolok.</p>
+   <dl>
+    <dt>E-mail</dt><dd><a href="mailto:hello@dalocska.hu">hello@dalocska.hu</a></dd>
+    <dt>Instagram</dt><dd><a href="https://www.instagram.com/dalocskagraphy/">@dalocskagraphy</a></dd>
+    <dt data-en="Based in">Helyszín</dt><dd data-en="Budapest and anywhere in Hungary">Budapest és országosan</dd>
+   </dl>
+  </div>
+  <form class="rv" id="form" name="ajanlatkeres">
+   <label><span data-en="Name">Név</span><input name="nev" required autocomplete="name"></label>
+   <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+   <label><span data-en="Service">Szolgáltatás</span>
+    <select name="szolgaltatas" id="svcSel">
+     <option value="portre" data-en="Portrait">Portré</option>
+     <option value="brand">Lifestyle &amp; Brand</option>
+     <option value="gasztro">Gasztro &amp; Hospitality</option>
+     <option value="event">Events</option>
+     <option value="video" data-en="Video &amp; Social Content">Videó &amp; Social Content</option>
+     <option value="egyeb" data-en="Something else">Valami más</option>
+    </select></label>
+   <label><span data-en="Preferred date (optional)">Tervezett időpont (nem kötelező)</span><input name="idopont" placeholder=""></label>
+   <label class="full"><span data-en="Tell me about your idea">Mesélj az elképzelésedről</span><textarea name="uzenet" required></textarea></label>
+   <div><button class="btn solid" type="submit" data-en="Send message">Üzenetet küldök</button></div>
+   <p class="sent" id="sent" hidden></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Kiss Lenke Dalocska Photography</span><a href="https://www.instagram.com/dalocskagraphy/">Instagram</a></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Kép">
+ <button class="x" id="lbx" aria-label="Bezárás">×</button>
+ <button class="pv" id="lbp" aria-label="Előző">‹</button>
+ <img id="lbi" alt="">
+ <button class="nx" id="lbn" aria-label="Következő">›</button>
+</div>
+
+<script>
+{
+/* A képek és ügyfelek listája a data/tartalom.json fájlból töltődik (ezt szerkeszti az /admin felület). */
+const FALLBACK={"galeria": [{"kep": "/img/portre-szemuveg.jpg", "kategoria": "portre"}, {"kep": "/img/vibe-terem.jpg", "kategoria": "gasztro"}, {"kep": "/img/gresham-pava-kezek.jpg", "kategoria": "brand"}, {"kep": "/img/hilda-sef.jpg", "kategoria": "gasztro"}, {"kep": "/img/portre-mosoly.jpg", "kategoria": "portre"}, {"kep": "/img/trattoria-homlokzat.jpg", "kategoria": "gasztro"}, {"kep": "/img/edinas-muhely.jpg", "kategoria": "brand"}, {"kep": "/img/borvacsora-pult.jpg", "kategoria": "event"}, {"kep": "/img/vibe-koktel.jpg", "kategoria": "gasztro"}, {"kep": "/img/portre-kapucni.jpg", "kategoria": "portre"}, {"kep": "/img/edinas-halak.jpg", "kategoria": "brand"}, {"kep": "/img/hilda-bar.jpg", "kategoria": "gasztro"}, {"kep": "/img/kucsmagomba.jpg", "kategoria": "gasztro"}, {"kep": "/img/borvacsora-terem.jpg", "kategoria": "event"}, {"kep": "/img/vibe-teritek.jpg", "kategoria": "gasztro"}, {"kep": "/img/portre-joga-matrac.jpg", "kategoria": "portre"}, {"kep": "/img/gresham-pava.jpg", "kategoria": "brand"}, {"kep": "/img/edinas-montblanc.jpg", "kategoria": "brand"}, {"kep": "/img/koktel.jpg", "kategoria": "gasztro"}, {"kep": "/img/borfesztival-mosoly.jpg", "kategoria": "event"}, {"kep": "/img/vibe-belso.jpg", "kategoria": "gasztro"}, {"kep": "/img/osteria-gnocchi.jpg", "kategoria": "gasztro"}, {"kep": "/img/edinas-arany-gyuru.jpg", "kategoria": "brand"}, {"kep": "/img/kimono.jpg", "kategoria": "divat"}, {"kep": "/img/kabat.jpg", "kategoria": "divat"}, {"kep": "/img/nonplusz-bezs.jpg", "kategoria": "divat"}, {"kep": "/img/zold-kabat.jpg", "kategoria": "divat"}, {"kep": "/img/csikos-mosoly.jpg", "kategoria": "divat"}, {"kep": "/img/basic-pamut.jpg", "kategoria": "divat"}, {"kep": "/img/joga.jpg", "kategoria": "divat"}, {"kep": "/img/telefonos.jpg", "kategoria": "divat"}, {"kep": "/img/zold-kabat-reszlet.jpg", "kategoria": "divat"}, {"kep": "/img/vibe-szojaszosz.jpg", "kategoria": "gasztro"}, {"kep": "/img/casa-pomodoro-pult.jpg", "kategoria": "gasztro"}, {"kep": "/img/borvacsora-tanyer.jpg", "kategoria": "event"}, {"kep": "/img/edinas-kezek.jpg", "kategoria": "brand"}, {"kep": "/img/zenobia.jpg", "kategoria": "gasztro"}, {"kep": "/img/garnelas.jpg", "kategoria": "gasztro"}, {"kep": "/img/dekor.jpg", "kategoria": "brand"}, {"kep": "/img/borfesztival-pizza.jpg", "kategoria": "event"}, {"kep": "/img/desszertek.jpg", "kategoria": "gasztro"}, {"kep": "/img/bor.jpg", "kategoria": "event"}, {"kep": "/img/pisztacia.jpg", "kategoria": "gasztro"}], "ugyfelek": [{"nev": "Four Seasons Gresham Palace", "logo": ""}, {"nev": "Zenobia", "logo": ""}, {"nev": "Trattoria Pomodoro", "logo": ""}, {"nev": "Osteria Pomodoro", "logo": ""}, {"nev": "Pizzabar Pomo d'Oro", "logo": ""}, {"nev": "Boho Bar", "logo": ""}, {"nev": "Esetleg Bisztró", "logo": ""}, {"nev": "Nonplusz", "logo": ""}, {"nev": "Edinas Paper", "logo": ""}]};
+/* Web3Forms hozzáférési kulcs az ajánlatkérő űrlaphoz – élesítéskor kerül ide. */
+const FORM_KEY='';
+const CAT={portre:['Portré','Portrait'],divat:['Lifestyle','Lifestyle'],brand:['Brand','Brand'],gasztro:['Gasztro & Hospitality','Food & Hospitality'],event:['Events','Events']};
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const src=k=>String(k||'').replace(/^\//,'');
+let lang='hu',P=[];
+const grid=document.getElementById('grid'),cl=document.getElementById('cl');
+const lab=c=>(CAT[c]||[c,c])[lang==='en'?1:0];
+
+function render(d){
+ P=(d.galeria||[]).filter(x=>x&&x.kep);
+ grid.innerHTML=P.map((p,i)=>`<button type="button" data-c="${esc(p.kategoria)}" data-i="${i}"><img src="${esc(src(p.kep))}" alt="${esc(lab(p.kategoria))}" loading="lazy"><span>${esc(lab(p.kategoria))}</span></button>`).join('');
+ cl.innerHTML=(d.ugyfelek||[]).map(u=>u.logo?`<img src="${esc(src(u.logo))}" alt="${esc(u.nev)}">`:`<span>${esc(u.nev)}</span>`).join('');
+ apply();
+}
+
+/* nyelvváltás */
+const T=[...document.querySelectorAll('[data-en]')];
+T.forEach(e=>e.dataset.hu=e.innerHTML);
+function setLang(l){
+ lang=l;document.documentElement.lang=l;
+ T.forEach(e=>e.innerHTML=e.dataset[l]);
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ grid.querySelectorAll('button').forEach(b=>{const p=P[b.dataset.i];b.querySelector('span').textContent=lab(p.kategoria)});
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+
+/* mobil menü */
+const menu=document.getElementById('menu'),bur=document.getElementById('burger');
+bur.onclick=()=>{const o=menu.classList.toggle('open');bur.setAttribute('aria-expanded',o)};
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');bur.setAttribute('aria-expanded',false)}));
+
+/* szűrő */
+const STEP=12;let filt='all',lim=STEP;const more=document.getElementById('more');
+function apply(){
+ let n=0,tot=0;
+ grid.querySelectorAll('button').forEach(g=>{const ok=filt==='all'||g.dataset.c===filt;if(ok)tot++;g.hidden=!(ok&&n<lim&&++n)});
+ more.hidden=tot<=lim;
+}
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ filt=b.dataset.f;lim=STEP;apply();
+});
+more.onclick=()=>{lim+=STEP;apply()};
+
+/* nagyító */
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');let cur=0;
+const vis=()=>[...grid.querySelectorAll('button:not([hidden])')].map(b=>+b.dataset.i);
+function show(i){cur=i;lbi.src=src(P[i].kep);lbi.alt=lab(P[i].kategoria);lb.classList.add('on');document.getElementById('lbx').focus()}
+function step(d){const v=vis();show(v[(v.indexOf(cur)+d+v.length)%v.length])}
+grid.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+document.getElementById('lbx').onclick=()=>lb.classList.remove('on');
+document.getElementById('lbp').onclick=()=>step(-1);
+document.getElementById('lbn').onclick=()=>step(1);
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+
+/* ajánlatkérés gomb -> előválasztott szolgáltatás */
+document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('svcSel').value=a.dataset.s}));
+
+/* űrlap: élesben a Web3Forms küldi e-mailben */
+const form=document.getElementById('form'),sent=document.getElementById('sent');
+const msg=(hu,en)=>{sent.hidden=false;sent.textContent=lang==='en'?en:hu};
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(!FORM_KEY){msg('Ez még előnézet – az élő oldalon innen érkezik meg az üzenet.','Preview only – on the live site this form will deliver your message.');return}
+ const d=Object.fromEntries(new FormData(form));d.access_key=FORM_KEY;d.subject='Új ajánlatkérés – dalocska.hu';d.from_name='dalocska.hu';
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
+  if(!r.ok)throw 0;form.reset();msg('Köszönöm, megkaptam az üzeneted! Hamarosan jelentkezem.','Thank you, your message has arrived! I will get back to you soon.')}
+ catch(err){msg('Valami hiba történt. Írj közvetlenül: hello@dalocska.hu','Something went wrong. Please write to hello@dalocska.hu')}
+});
+
+/* megjelenés görgetéskor */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* tartalom betöltése */
+render(FALLBACK);
+fetch('data/tartalom.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{render(d);if(lang==='en')setLang('en')}).catch(()=>{});
+try{if(localStorage.getItem('lang')==='en')setLang('en')}catch(e){}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+{
+ "galeria": [
+  {
+   "kep": "/img/portre-szemuveg.jpg",
+   "kategoria": "portre"
+  },
+  {
+   "kep": "/img/vibe-terem.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/gresham-pava-kezek.jpg",
+   "kategoria": "brand"
+  },
+  {
+   "kep": "/img/hilda-sef.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/portre-mosoly.jpg",
+   "kategoria": "portre"
+  },
+  {
+   "kep": "/img/trattoria-homlokzat.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/edinas-muhely.jpg",
+   "kategoria": "brand"
+  },
+  {
+   "kep": "/img/borvacsora-pult.jpg",
+   "kategoria": "event"
+  },
+  {
+   "kep": "/img/vibe-koktel.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/portre-kapucni.jpg",
+   "kategoria": "portre"
+  },
+  {
+   "kep": "/img/edinas-halak.jpg",
+   "kategoria": "brand"
+  },
+  {
+   "kep": "/img/hilda-bar.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/kucsmagomba.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/borvacsora-terem.jpg",
+   "kategoria": "event"
+  },
+  {
+   "kep": "/img/vibe-teritek.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/portre-joga-matrac.jpg",
+   "kategoria": "portre"
+  },
+  {
+   "kep": "/img/gresham-pava.jpg",
+   "kategoria": "brand"
+  },
+  {
+   "kep": "/img/edinas-montblanc.jpg",
+   "kategoria": "brand"
+  },
+  {
+   "kep": "/img/koktel.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/borfesztival-mosoly.jpg",
+   "kategoria": "event"
+  },
+  {
+   "kep": "/img/vibe-belso.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/osteria-gnocchi.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/edinas-arany-gyuru.jpg",
+   "kategoria": "brand"
+  },
+  {
+   "kep": "/img/kimono.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/kabat.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/nonplusz-bezs.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/zold-kabat.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/csikos-mosoly.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/basic-pamut.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/joga.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/telefonos.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/zold-kabat-reszlet.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/vibe-szojaszosz.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/casa-pomodoro-pult.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/borvacsora-tanyer.jpg",
+   "kategoria": "event"
+  },
+  {
+   "kep": "/img/edinas-kezek.jpg",
+   "kategoria": "brand"
+  },
+  {
+   "kep": "/img/zenobia.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/garnelas.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/dekor.jpg",
+   "kategoria": "brand"
+  },
+  {
+   "kep": "/img/borfesztival-pizza.jpg",
+   "kategoria": "event"
+  },
+  {
+   "kep": "/img/desszertek.jpg",
+   "kategoria": "gasztro"
+  },
+  {
+   "kep": "/img/bor.jpg",
+   "kategoria": "event"
+  },
+  {
+   "kep": "/img/pisztacia.jpg",
+   "kategoria": "gasztro"
+  }
+ ],
+ "ugyfelek": [
+  {
+   "nev": "Four Seasons Gresham Palace",
+   "logo": ""
+  },
+  {
+   "nev": "Zenobia",
+   "logo": ""
+  },
+  {
+   "nev": "Trattoria Pomodoro",
+   "logo": ""
+  },
+  {
+   "nev": "Osteria Pomodoro",
+   "logo": ""
+  },
+  {
+   "nev": "Pizzabar Pomo d'Oro",
+   "logo": ""
+  },
+  {
+   "nev": "Boho Bar",
+   "logo": ""
+  },
+  {
+   "nev": "Esetleg Bisztró",
+   "logo": ""
+  },
+  {
+   "nev": "Nonplusz",
+   "logo": ""
+  },
+  {
+   "nev": "Edinas Paper",
+   "logo": ""
+  }
+ ]
+}
