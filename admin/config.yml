@@ -66,6 +66,7 @@ collections:
             summary: "{{fields.kategoria}} – {{fields.kep}}"
             fields:
               - { name: kep, label: Kép, widget: image }
+              - { name: leiras, label: "Képleírás (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string, required: false }
               - name: kategoria
                 label: Kategória
                 widget: select

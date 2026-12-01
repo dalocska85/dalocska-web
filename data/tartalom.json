@@ -24,175 +24,218 @@
  "galeria": [
   {
    "kep": "/img/portre-szemuveg.jpg",
-   "kategoria": "portre"
+   "kategoria": "portre",
+   "leiras": "Portré egy vörös hajú, szemüveges nőről"
   },
   {
    "kep": "/img/vibe-terem.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Napfényes étterembelső narancs fotelekkel"
   },
   {
    "kep": "/img/gresham-pava-kezek.jpg",
-   "kategoria": "brand"
+   "kategoria": "brand",
+   "leiras": "Papír páva installáció készítése a Four Seasons Gresham Palace-ban"
   },
   {
    "kep": "/img/hilda-sef.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Séf tálal a konyhán"
   },
   {
    "kep": "/img/portre-mosoly.jpg",
-   "kategoria": "portre"
+   "kategoria": "portre",
+   "leiras": "Nevető nő fekete garbóban, stúdióportré"
   },
   {
    "kep": "/img/trattoria-homlokzat.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "A Pomo d'Oro étterem kivilágított homlokzata este"
   },
   {
    "kep": "/img/edinas-muhely.jpg",
-   "kategoria": "brand"
+   "kategoria": "brand",
+   "leiras": "Edinas Paper alkotó munka közben a műhelyben"
   },
   {
    "kep": "/img/borvacsora-pult.jpg",
-   "kategoria": "event"
+   "kategoria": "event",
+   "leiras": "Házigazda beszél egy borvacsorán az Osteria Pomodoróban"
   },
   {
    "kep": "/img/vibe-koktel.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Koktél a bárpulton, aranyló csillár alatt"
   },
   {
    "kep": "/img/portre-kapucni.jpg",
-   "kategoria": "portre"
+   "kategoria": "portre",
+   "leiras": "Portré egy vörös hajú nőről mintás kabátban"
   },
   {
    "kep": "/img/edinas-halak.jpg",
-   "kategoria": "brand"
+   "kategoria": "brand",
+   "leiras": "Arany papír zodiákus-részlet, halak jegy"
   },
   {
    "kep": "/img/hilda-bar.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Bárpult függőlámpákkal egy budapesti étteremben"
   },
   {
    "kep": "/img/kucsmagomba.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Séf tálal egy kucsmagombás fogást"
   },
   {
    "kep": "/img/borvacsora-terem.jpg",
-   "kategoria": "event"
+   "kategoria": "event",
+   "leiras": "Vendégek egy borvacsorán, boltíves pincében"
   },
   {
    "kep": "/img/vibe-teritek.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Megterített asztal napfényben, bordó szalvétával"
   },
   {
    "kep": "/img/portre-joga-matrac.jpg",
-   "kategoria": "portre"
+   "kategoria": "portre",
+   "leiras": "Szőke nő sapkában, jógamatraccal"
   },
   {
    "kep": "/img/gresham-pava.jpg",
-   "kategoria": "brand"
+   "kategoria": "brand",
+   "leiras": "Kék-arany papír páva installáció budapesti épületekkel"
   },
   {
    "kep": "/img/edinas-montblanc.jpg",
-   "kategoria": "brand"
+   "kategoria": "brand",
+   "leiras": "Montblanc papírmakett készítése csipesszel"
   },
   {
    "kep": "/img/koktel.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Koktélok egy bárpulton"
   },
   {
    "kep": "/img/borfesztival-mosoly.jpg",
-   "kategoria": "event"
+   "kategoria": "event",
+   "leiras": "Mosolygó borász egy borfesztiválon"
   },
   {
    "kep": "/img/vibe-belso.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Modern étterembelső ívelt fényekkel"
   },
   {
    "kep": "/img/osteria-gnocchi.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Gnocchi tányéron az Osteria Pomodoróban"
   },
   {
    "kep": "/img/edinas-arany-gyuru.jpg",
-   "kategoria": "brand"
+   "kategoria": "brand",
+   "leiras": "Arany papírgyűrűk részlete"
   },
   {
    "kep": "/img/kimono.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Nő csíkos kimonóban, napfényben"
   },
   {
    "kep": "/img/kabat.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Lifestyle divatfotó, nő teveszín kabátban"
   },
   {
    "kep": "/img/nonplusz-bezs.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Mosolygó nő bézs Nonplusz ruhában"
   },
   {
    "kep": "/img/zold-kabat.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Divatfotó, nő zöld kabátban"
   },
   {
    "kep": "/img/csikos-mosoly.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Nevető nő csíkos felsőben, lifestyle fotó"
   },
   {
    "kep": "/img/basic-pamut.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Modell narancs pólóban, divatfotó"
   },
   {
    "kep": "/img/joga.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Jóga lifestyle fotó"
   },
   {
    "kep": "/img/telefonos.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Szőke nő telefonnal, zöld garbóban"
   },
   {
    "kep": "/img/zold-kabat-reszlet.jpg",
-   "kategoria": "divat"
+   "kategoria": "divat",
+   "leiras": "Zöld kabát részlete, divatfotó"
   },
   {
    "kep": "/img/vibe-szojaszosz.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Szójaszósz öntése egy étteremben"
   },
   {
    "kep": "/img/casa-pomodoro-pult.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Házigazda a bárpultnál egy olasz étteremben"
   },
   {
    "kep": "/img/borvacsora-tanyer.jpg",
-   "kategoria": "event"
+   "kategoria": "event",
+   "leiras": "Fogás egy borvacsorán"
   },
   {
    "kep": "/img/edinas-kezek.jpg",
-   "kategoria": "brand"
+   "kategoria": "brand",
+   "leiras": "Papírmakett készítése, kezek közelről"
   },
   {
    "kep": "/img/zenobia.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Étel a Zenobia étteremben"
   },
   {
    "kep": "/img/garnelas.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Garnélás fogás tányéron"
   },
   {
    "kep": "/img/dekor.jpg",
-   "kategoria": "brand"
+   "kategoria": "brand",
+   "leiras": "Narancs-arany papírdekoráció"
   },
   {
    "kep": "/img/borfesztival-pizza.jpg",
-   "kategoria": "event"
+   "kategoria": "event",
+   "leiras": "Pizzasütés kemencében egy borfesztiválon"
   },
   {
    "kep": "/img/desszertek.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Desszertek egy olasz étteremben"
   },
   {
    "kep": "/img/bor.jpg",
-   "kategoria": "event"
+   "kategoria": "event",
+   "leiras": "Borospohár egy vacsorán"
   },
   {
    "kep": "/img/pisztacia.jpg",
-   "kategoria": "gasztro"
+   "kategoria": "gasztro",
+   "leiras": "Pisztácia hullik egy pizzára"
   }
  ],
  "ugyfelek": [
@@ -235,8 +278,8 @@
  ],
  "szovegek": {
   "hero_alcim": {
-   "hu": "Portré · Lifestyle & Brand · Gasztro & Hospitality · Videó",
-   "en": "Portrait · Lifestyle & Brand · Food & Hospitality · Video"
+   "hu": "Budapesti fotós · Portré · Lifestyle & Brand · Gasztro & Hospitality · Videó",
+   "en": "Budapest photographer · Portrait · Lifestyle & Brand · Food & Hospitality · Video"
   },
   "hero_cim": {
    "hu": "Hangulat, *természetes* jelenlét.",
