@@ -1,4 +1,26 @@
 {
+ "nyitokepek": [
+  {
+   "kep": "/img/kimono.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/portre-szemuveg.jpg",
+   "kategoria": "portre"
+  },
+  {
+   "kep": "/img/kucsmagomba.jpg",
+   "kategoria": "gasztro"
+  }
+ ],
+ "szolgaltatas_kepek": {
+  "portre": "/img/portre-kapucni.jpg",
+  "brand": "/img/edinas-muhely.jpg",
+  "gasztro": "/img/vibe-terem.jpg",
+  "event": "/img/borvacsora-pult.jpg",
+  "video": "/img/pisztacia.jpg"
+ },
+ "rolam_kep": "/img/rolam.jpg",
  "galeria": [
   {
    "kep": "/img/portre-szemuveg.jpg",
@@ -210,5 +232,115 @@
    "nev": "Edinas Paper",
    "logo": ""
   }
- ]
+ ],
+ "szovegek": {
+  "hero_alcim": {
+   "hu": "Portré · Lifestyle & Brand · Gasztro & Hospitality · Videó",
+   "en": "Portrait · Lifestyle & Brand · Food & Hospitality · Video"
+  },
+  "hero_cim": {
+   "hu": "Hangulat, *természetes* jelenlét.",
+   "en": "Atmosphere, *natural* presence."
+  },
+  "hero_szoveg": {
+   "hu": "Fotók és videók embereknek, márkáknak és helyeknek – karakterrel, őszintén, és a részletekre figyelve, amelyek elmesélik a történetet.",
+   "en": "Photographs and video for people, brands and places – with character, honesty and an eye for the details that tell the story."
+  },
+  "bemutatkozas_1": {
+   "hu": "Embereknek, márkáknak, vállalkozásoknak és kreatív projekteknek készítek természetes, karakteres képeket – emberekről, helyekről és termékekről, a mindennapi pillanatoktól a kampányokig.",
+   "en": "I create natural, characterful images for people, brands, businesses and creative projects – of people, places and products, from everyday moments to campaigns."
+  },
+  "bemutatkozas_2": {
+   "hu": "A célom egy egységes, felismerhető vizuális világ: olyan képek, amelyek tényleg rólad szólnak.",
+   "en": "My goal is a coherent, recognisable visual world – images that feel like you."
+  },
+  "szolg_bevezeto": {
+   "hu": "Fotózás és videós tartalomkészítés embereknek, márkáknak és vendéglátóhelyeknek.",
+   "en": "Photography and video for people, brands and venues."
+  },
+  "portre_cim": {
+   "hu": "Portrék, amelyek rólad szólnak",
+   "en": "Portraits that feel like you"
+  },
+  "portre_szoveg": {
+   "hu": "Laza, természetes portrék, merev beállítások nélkül – csak te, jó fényben, jó hangulatban. Magadnak, ajándékba, vagy egy életszakasz megörökítésére. Fotózhatunk szabadban, otthonodban vagy stúdióban.",
+   "en": "Relaxed, natural portraits – no stiff poses, just you, in good light and good company. For yourself, as a gift, or to capture a chapter of your life. We can shoot outdoors, at your home or in a studio."
+  },
+  "brand_cim": {
+   "hu": "Képek egy márka saját karakterével",
+   "en": "Images with a brand's own character"
+  },
+  "brand_szoveg": {
+   "hu": "Márkáknak, divat- és lifestyle projekteknek, designereknek és vállalkozásoknak: természetes, hangulatos képek a termékeidről, a teredről, a csapatodról és arról, ahogyan dolgoztok. Kampányokhoz, weboldalra és social media felületekre.",
+   "en": "For brands, fashion and lifestyle projects, designers and businesses: natural, atmospheric images of your products, your space, your team and the way you work. For campaigns, your website and social media."
+  },
+  "gasztro_cim": {
+   "hu": "Egy hely íze és hangulata",
+   "en": "The taste and atmosphere of a place"
+  },
+  "gasztro_szoveg": {
+   "hu": "Éttermek, hotelek, bárok és kávézók fotózása. Az ételek mellett a hely atmoszférája, enteriőrje és az emberek is fontos szerepet kapnak – olyan képek, amelyek megmutatják egy hely egyedi világát, és kedvet adnak a betéréshez.",
+   "en": "Restaurants, hotels, bars and cafés. Beyond the dishes, I capture the atmosphere, the interior and the people – images that show the unique world of a place and make guests want to come in."
+  },
+  "event_cim": {
+   "hu": "A pillanatok – és a hangulat körülöttük",
+   "en": "The moments – and the mood around them"
+  },
+  "event_szoveg": {
+   "hu": "Céges rendezvények, fesztiválok, workshopok, megnyitók, konferenciák, brand- és gasztroesemények dokumentálása. A fontos pillanatok mellett a hangulatot, a részleteket és az esemény valódi karakterét is megörökítem.",
+   "en": "Corporate events, festivals, workshops, openings, conferences, brand and food events. Alongside the key moments, I capture the atmosphere, the details and the real character of the event."
+  },
+  "video_cim": {
+   "hu": "Történetek mozgásban",
+   "en": "Stories in motion"
+  },
+  "video_szoveg": {
+   "hu": "Rövid Reels és social media tartalmaktól a kampányvideókig. A videós munkákban férjemmel, Dálnoki Robival dolgozom együtt, a koncepciótól a forgatáson át a vágásig.",
+   "en": "From short Reels and social content to campaign films. I work on video projects together with my husband, Robi Dálnoki – from concept through the shoot to the final edit."
+  },
+  "rolam_cim": {
+   "hu": "A fényképezőgép mögött",
+   "en": "Behind the camera"
+  },
+  "rolam_idezet": {
+   "hu": "A természetes pillanatokban, a részletekben és a valódi történetekben keresem egy márka karakterét.",
+   "en": "I look for a brand's character in natural moments, in details and in real stories."
+  },
+  "rolam_1": {
+   "hu": "Több mint egy évtizede dolgozom a vizuális szakmában. Grafikusművészi hátterem erősen meghatározza a gondolkodásomat: a művészet, a design és a múzeumok világa mindig is közel álltak hozzám, és ezt a szemléletet a fotózásban is magammal viszem. Nem egyszerűen képeket szeretnék készíteni, hanem olyan vizuális anyagokat, amelyeknek karakterük van.",
+   "en": "I have worked in the visual field for more than a decade. My background in graphic art shapes the way I see: art, design and museums have always been close to me, and I bring that perspective to photography. I don't just want to take pictures – I want to create images with character."
+  },
+  "rolam_2": {
+   "hu": "Leginkább olyan márkákkal, vállalkozásokkal és kreatív emberekkel szeretek dolgozni, akik valamit létrehoznak, és ezt a saját világukon keresztül szeretnék megmutatni – különösen a gasztronómia, a divat és a lifestyle világában. Szeretek belépni a kulisszák mögé, és képekben megmutatni azt, ami kívülről talán nem látható.",
+   "en": "I love working with brands, businesses and creative people who make something and want to show it through their own world – especially in food, fashion and lifestyle. I like to step behind the scenes and show what might not be visible from the outside."
+  },
+  "rolam_3": {
+   "hu": "A videós projekteket férjemmel, Dálnoki Robival közösen készítjük: Robi a filmes munkáért és a vágásért felel, én a koncepcióért és a vizuális megvalósításért.",
+   "en": "Video projects are a joint effort with my husband, Robi Dálnoki: he leads filming and editing, I take care of the concept and the visual direction."
+  },
+  "kapcsolat_cim": {
+   "hu": "Van egy elképzelésed?",
+   "en": "Have an idea?"
+  },
+  "kapcsolat_szoveg": {
+   "hu": "Mesélj róla, és nézzük meg együtt, hogyan lehet képekben megvalósítani. Általában két munkanapon belül válaszolok.",
+   "en": "Tell me about it and let's see how we can bring it to life in pictures. I usually reply within two working days."
+  },
+  "helyszin": {
+   "hu": "Budapest és országosan",
+   "en": "Budapest and anywhere in Hungary"
+  },
+  "brand_lista": {
+   "hu": "Divat & lookbook\nTermékfotó\nCsapat & munkakörnyezet\nSzemélyes márka",
+   "en": "Fashion & lookbook\nProducts\nTeam & workplace\nPersonal brand"
+  },
+  "gasztro_lista": {
+   "hu": "Ételek & italok\nEnteriőr & exteriőr\nKonyha & csapat\nÉtlap & social media",
+   "en": "Food & drinks\nInterior & exterior\nKitchen & team\nMenu & social"
+  },
+  "video_lista": {
+   "hu": "Reels & rövid videók\nBrand- és kampányvideók\nRendezvényvideók\nSocial tartalomcsomagok",
+   "en": "Reels & short videos\nBrand & campaign films\nEvent films\nSocial content packages"
+  }
+ }
 }
