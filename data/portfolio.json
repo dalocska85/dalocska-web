@@ -8,7 +8,8 @@
    "kategoria": "portre",
    "kiemelt": true,
    "alt_hu": "Portré egy vörös hajú, szemüveges nőről",
-   "alt_en": "Portrait of a red-haired woman with glasses"
+   "alt_en": "Portrait of a red-haired woman with glasses",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -18,7 +19,8 @@
    "kategoria": "gasztro",
    "kiemelt": true,
    "alt_hu": "Napfényes étterembelső narancs fotelekkel",
-   "alt_en": "Sunlit restaurant interior with orange armchairs"
+   "alt_en": "Sunlit restaurant interior with orange armchairs",
+   "ugyfel": "VIBE"
   },
   {
    "tipus": "kep",
@@ -28,7 +30,8 @@
    "kategoria": "brand",
    "kiemelt": true,
    "alt_hu": "Papír páva installáció készítése a Four Seasons Gresham Palace-ban",
-   "alt_en": "Hands assembling a paper peacock installation at Four Seasons Gresham Palace"
+   "alt_en": "Hands assembling a paper peacock installation at Four Seasons Gresham Palace",
+   "ugyfel": "Edinas Paper × Four Seasons Gresham Palace"
   },
   {
    "tipus": "video",
@@ -38,7 +41,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Minta videó: pisztácia hullik egy pizzára (cseréld a saját videódra)",
-   "alt_en": "Sample video: pistachios falling onto a pizza"
+   "alt_en": "Sample video: pistachios falling onto a pizza",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -48,7 +52,8 @@
    "kategoria": "gasztro",
    "kiemelt": true,
    "alt_hu": "Séf tálal a konyhán",
-   "alt_en": "Chef plating a dish in the kitchen"
+   "alt_en": "Chef plating a dish in the kitchen",
+   "ugyfel": "Hilda"
   },
   {
    "tipus": "kep",
@@ -58,7 +63,8 @@
    "kategoria": "portre",
    "kiemelt": true,
    "alt_hu": "Nevető nő fekete garbóban, stúdióportré",
-   "alt_en": "Laughing woman in a black turtleneck, studio portrait"
+   "alt_en": "Laughing woman in a black turtleneck, studio portrait",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -68,7 +74,8 @@
    "kategoria": "gasztro",
    "kiemelt": true,
    "alt_hu": "A Pomo d'Oro étterem kivilágított homlokzata este",
-   "alt_en": "Illuminated facade of the Pomo d'Oro restaurant at night"
+   "alt_en": "Illuminated facade of the Pomo d'Oro restaurant at night",
+   "ugyfel": "Trattoria Pomodoro"
   },
   {
    "tipus": "kep",
@@ -78,7 +85,8 @@
    "kategoria": "brand",
    "kiemelt": true,
    "alt_hu": "Edinas Paper alkotó munka közben a műhelyben",
-   "alt_en": "Edinas Paper artist at work in her studio"
+   "alt_en": "Edinas Paper artist at work in her studio",
+   "ugyfel": "Edinas Paper"
   },
   {
    "tipus": "kep",
@@ -88,7 +96,8 @@
    "kategoria": "divat",
    "kiemelt": true,
    "alt_hu": "Nő csíkos kimonóban, napfényben",
-   "alt_en": "Woman in a striped kimono in sunlight"
+   "alt_en": "Woman in a striped kimono in sunlight",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -98,7 +107,8 @@
    "kategoria": "event",
    "kiemelt": true,
    "alt_hu": "Házigazda beszél egy borvacsorán az Osteria Pomodoróban",
-   "alt_en": "Host speaking at a wine dinner at Osteria Pomodoro"
+   "alt_en": "Host speaking at a wine dinner at Osteria Pomodoro",
+   "ugyfel": "Osteria Pomodoro"
   },
   {
    "tipus": "kep",
@@ -108,7 +118,8 @@
    "kategoria": "gasztro",
    "kiemelt": true,
    "alt_hu": "Koktél a bárpulton, aranyló csillár alatt",
-   "alt_en": "Cocktail on the bar under a golden chandelier"
+   "alt_en": "Cocktail on the bar under a golden chandelier",
+   "ugyfel": "VIBE"
   },
   {
    "tipus": "kep",
@@ -118,7 +129,8 @@
    "kategoria": "portre",
    "kiemelt": true,
    "alt_hu": "Portré egy vörös hajú nőről mintás kabátban",
-   "alt_en": "Portrait of a red-haired woman in a patterned coat"
+   "alt_en": "Portrait of a red-haired woman in a patterned coat",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -128,7 +140,8 @@
    "kategoria": "brand",
    "kiemelt": true,
    "alt_hu": "Arany papír zodiákus-részlet, halak jegy",
-   "alt_en": "Golden paper zodiac detail, Pisces"
+   "alt_en": "Golden paper zodiac detail, Pisces",
+   "ugyfel": "Edinas Paper"
   },
   {
    "tipus": "kep",
@@ -138,7 +151,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Bárpult függőlámpákkal egy budapesti étteremben",
-   "alt_en": "Bar counter with pendant lights in a Budapest restaurant"
+   "alt_en": "Bar counter with pendant lights in a Budapest restaurant",
+   "ugyfel": "Hilda"
   },
   {
    "tipus": "kep",
@@ -148,7 +162,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Séf tálal egy kucsmagombás fogást",
-   "alt_en": "Chef plating a morel mushroom dish"
+   "alt_en": "Chef plating a morel mushroom dish",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -158,7 +173,8 @@
    "kategoria": "event",
    "kiemelt": false,
    "alt_hu": "Vendégek egy borvacsorán, boltíves pincében",
-   "alt_en": "Guests at a wine dinner in a vaulted cellar"
+   "alt_en": "Guests at a wine dinner in a vaulted cellar",
+   "ugyfel": "Osteria Pomodoro"
   },
   {
    "tipus": "kep",
@@ -168,7 +184,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Megterített asztal napfényben, bordó szalvétával",
-   "alt_en": "Table set in sunlight with burgundy napkins"
+   "alt_en": "Table set in sunlight with burgundy napkins",
+   "ugyfel": "VIBE"
   },
   {
    "tipus": "kep",
@@ -178,7 +195,8 @@
    "kategoria": "portre",
    "kiemelt": false,
    "alt_hu": "Szőke nő sapkában, jógamatraccal",
-   "alt_en": "Blonde woman in a beanie with a yoga mat"
+   "alt_en": "Blonde woman in a beanie with a yoga mat",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -188,7 +206,8 @@
    "kategoria": "brand",
    "kiemelt": false,
    "alt_hu": "Kék-arany papír páva installáció budapesti épületekkel",
-   "alt_en": "Blue and gold paper peacock installation with Budapest buildings"
+   "alt_en": "Blue and gold paper peacock installation with Budapest buildings",
+   "ugyfel": "Edinas Paper × Four Seasons Gresham Palace"
   },
   {
    "tipus": "kep",
@@ -198,7 +217,8 @@
    "kategoria": "brand",
    "kiemelt": false,
    "alt_hu": "Montblanc papírmakett készítése csipesszel",
-   "alt_en": "Assembling a Montblanc paper model with tweezers"
+   "alt_en": "Assembling a Montblanc paper model with tweezers",
+   "ugyfel": "Edinas Paper"
   },
   {
    "tipus": "kep",
@@ -208,7 +228,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Koktélok egy bárpulton",
-   "alt_en": "Cocktails on a bar counter"
+   "alt_en": "Cocktails on a bar counter",
+   "ugyfel": "Boho Bar"
   },
   {
    "tipus": "kep",
@@ -218,7 +239,8 @@
    "kategoria": "event",
    "kiemelt": false,
    "alt_hu": "Mosolygó borász egy borfesztiválon",
-   "alt_en": "Smiling winemaker at a wine festival"
+   "alt_en": "Smiling winemaker at a wine festival",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -228,7 +250,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Modern étterembelső ívelt fényekkel",
-   "alt_en": "Modern restaurant interior with curved lights"
+   "alt_en": "Modern restaurant interior with curved lights",
+   "ugyfel": "VIBE"
   },
   {
    "tipus": "kep",
@@ -238,7 +261,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Gnocchi tányéron az Osteria Pomodoróban",
-   "alt_en": "Gnocchi on a plate at Osteria Pomodoro"
+   "alt_en": "Gnocchi on a plate at Osteria Pomodoro",
+   "ugyfel": "Osteria Pomodoro"
   },
   {
    "tipus": "kep",
@@ -248,7 +272,8 @@
    "kategoria": "brand",
    "kiemelt": false,
    "alt_hu": "Arany papírgyűrűk részlete",
-   "alt_en": "Detail of golden paper rings"
+   "alt_en": "Detail of golden paper rings",
+   "ugyfel": "Edinas Paper"
   },
   {
    "tipus": "kep",
@@ -258,7 +283,8 @@
    "kategoria": "divat",
    "kiemelt": false,
    "alt_hu": "Lifestyle divatfotó, nő teveszín kabátban",
-   "alt_en": "Lifestyle fashion photo, woman in a camel coat"
+   "alt_en": "Lifestyle fashion photo, woman in a camel coat",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -268,7 +294,8 @@
    "kategoria": "divat",
    "kiemelt": false,
    "alt_hu": "Mosolygó nő bézs Nonplusz ruhában",
-   "alt_en": "Smiling woman in a beige Nonplusz outfit"
+   "alt_en": "Smiling woman in a beige Nonplusz outfit",
+   "ugyfel": "Nonplusz"
   },
   {
    "tipus": "kep",
@@ -278,7 +305,8 @@
    "kategoria": "divat",
    "kiemelt": false,
    "alt_hu": "Divatfotó, nő zöld kabátban",
-   "alt_en": "Fashion photo, woman in a green coat"
+   "alt_en": "Fashion photo, woman in a green coat",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -288,7 +316,8 @@
    "kategoria": "divat",
    "kiemelt": false,
    "alt_hu": "Nevető nő csíkos felsőben, lifestyle fotó",
-   "alt_en": "Laughing woman in a striped top, lifestyle photo"
+   "alt_en": "Laughing woman in a striped top, lifestyle photo",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -298,7 +327,8 @@
    "kategoria": "divat",
    "kiemelt": false,
    "alt_hu": "Modell narancs pólóban, divatfotó",
-   "alt_en": "Model in an orange T-shirt, fashion photo"
+   "alt_en": "Model in an orange T-shirt, fashion photo",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -308,7 +338,8 @@
    "kategoria": "divat",
    "kiemelt": false,
    "alt_hu": "Jóga lifestyle fotó",
-   "alt_en": "Yoga lifestyle photo"
+   "alt_en": "Yoga lifestyle photo",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -318,7 +349,8 @@
    "kategoria": "divat",
    "kiemelt": false,
    "alt_hu": "Szőke nő telefonnal, zöld garbóban",
-   "alt_en": "Blonde woman with a phone in a green turtleneck"
+   "alt_en": "Blonde woman with a phone in a green turtleneck",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -328,7 +360,8 @@
    "kategoria": "divat",
    "kiemelt": false,
    "alt_hu": "Zöld kabát részlete, divatfotó",
-   "alt_en": "Detail of a green coat, fashion photo"
+   "alt_en": "Detail of a green coat, fashion photo",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -338,7 +371,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Szójaszósz öntése egy étteremben",
-   "alt_en": "Pouring soy sauce in a restaurant"
+   "alt_en": "Pouring soy sauce in a restaurant",
+   "ugyfel": "VIBE"
   },
   {
    "tipus": "kep",
@@ -348,7 +382,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Házigazda a bárpultnál egy olasz étteremben",
-   "alt_en": "Host at the bar of an Italian restaurant"
+   "alt_en": "Host at the bar of an Italian restaurant",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -358,7 +393,8 @@
    "kategoria": "event",
    "kiemelt": false,
    "alt_hu": "Fogás egy borvacsorán",
-   "alt_en": "A course served at a wine dinner"
+   "alt_en": "A course served at a wine dinner",
+   "ugyfel": "Osteria Pomodoro"
   },
   {
    "tipus": "kep",
@@ -368,7 +404,8 @@
    "kategoria": "brand",
    "kiemelt": false,
    "alt_hu": "Papírmakett készítése, kezek közelről",
-   "alt_en": "Close-up of hands making a paper model"
+   "alt_en": "Close-up of hands making a paper model",
+   "ugyfel": "Edinas Paper"
   },
   {
    "tipus": "kep",
@@ -378,7 +415,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Étel a Zenobia étteremben",
-   "alt_en": "A dish at Zenobia restaurant"
+   "alt_en": "A dish at Zenobia restaurant",
+   "ugyfel": "Zenobia"
   },
   {
    "tipus": "kep",
@@ -388,7 +426,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Garnélás fogás tányéron",
-   "alt_en": "Prawn dish on a plate"
+   "alt_en": "Prawn dish on a plate",
+   "ugyfel": "Pizzabar Pomo d'Oro"
   },
   {
    "tipus": "kep",
@@ -398,7 +437,8 @@
    "kategoria": "brand",
    "kiemelt": false,
    "alt_hu": "Narancs-arany papírdekoráció",
-   "alt_en": "Orange and gold paper decoration"
+   "alt_en": "Orange and gold paper decoration",
+   "ugyfel": "Edinas Paper"
   },
   {
    "tipus": "kep",
@@ -408,7 +448,8 @@
    "kategoria": "event",
    "kiemelt": false,
    "alt_hu": "Pizzasütés kemencében egy borfesztiválon",
-   "alt_en": "Baking pizza in a wood-fired oven at a wine festival"
+   "alt_en": "Baking pizza in a wood-fired oven at a wine festival",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -418,7 +459,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Desszertek egy olasz étteremben",
-   "alt_en": "Desserts in an Italian restaurant"
+   "alt_en": "Desserts in an Italian restaurant",
+   "ugyfel": "Pizzabar Pomo d'Oro"
   },
   {
    "tipus": "kep",
@@ -428,7 +470,8 @@
    "kategoria": "event",
    "kiemelt": false,
    "alt_hu": "Borospohár egy vacsorán",
-   "alt_en": "Wine glass at a dinner"
+   "alt_en": "Wine glass at a dinner",
+   "ugyfel": ""
   },
   {
    "tipus": "kep",
@@ -438,7 +481,8 @@
    "kategoria": "gasztro",
    "kiemelt": false,
    "alt_hu": "Pisztácia hullik egy pizzára",
-   "alt_en": "Pistachios falling onto a pizza"
+   "alt_en": "Pistachios falling onto a pizza",
+   "ugyfel": "Pizzabar Pomo d'Oro"
   }
  ]
 }

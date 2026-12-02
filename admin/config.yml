@@ -60,6 +60,11 @@ collections:
                 widget: string
                 required: false
                 hint: "YouTube- vagy Vimeo-link a teljes, hangos változathoz. Nagyításkor jelenik meg."
+              - name: ugyfel
+                label: Ügyfél / projekt neve (nem kötelező)
+                widget: string
+                required: false
+                hint: "Pl. Nonplusz, Osteria Pomodoro. Nagyításkor és a kép alatt jelenik meg. Ha üres, csak a kategória látszik."
               - name: kategoria
                 label: "Kategória (videónál nem számít)"
                 widget: select
