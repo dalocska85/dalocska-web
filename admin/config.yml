@@ -69,6 +69,17 @@ collections:
                   - { label: Brand, value: brand }
                   - { label: Gasztro & Hospitality, value: gasztro }
                   - { label: Events, value: event }
+              - name: fokusz
+                label: Kivágás fókusza
+                widget: select
+                default: auto
+                required: false
+                hint: "Ha a rácsban levágja a fejet vagy a lényeget, állítsd „Fent”-re. Automatikus: a kép felső harmada marad látható."
+                options:
+                  - { label: Automatikus, value: auto }
+                  - { label: "Fent (arc, fej)", value: fent }
+                  - { label: Közép, value: kozep }
+                  - { label: Lent, value: lent }
               - { name: kiemelt, label: "Kiemelt munka (csak képeknél: megjelenik a „Kiemelt munkák” nézetben)", widget: boolean, default: false }
               - { name: alt_hu, label: "Képleírás magyarul (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string }
               - { name: alt_en, label: Képleírás angolul, widget: string, required: false }

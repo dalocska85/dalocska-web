@@ -102,10 +102,10 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .it{margin:0}
 .it button{display:block;width:100%;padding:0;border:0;background:var(--card);cursor:zoom-in;overflow:hidden;position:relative}
 .it .ph{aspect-ratio:4/5}
-.g-a>.it:first-child .ph,.g-c>.it:last-child .ph{aspect-ratio:4/5}
-.g-a>.it:not(:first-child) .ph,.g-c>.it:not(:last-child) .ph{aspect-ratio:5/4}
+.g-a>.it:first-child .ph,.g-c>.it:last-child .ph{aspect-ratio:2/3}
+.g-a>.it:not(:first-child) .ph,.g-c>.it:not(:last-child) .ph{aspect-ratio:1/1}
 .g-b .ph{aspect-ratio:3/4}
-.it img,.it video{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.it img,.it video{transition:transform 1.2s cubic-bezier(.2,.7,.2,1);object-position:50% var(--fy,22%)}
 .it button:hover img,.it button:hover video{transform:scale(1.03)}
 .it figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font:italic 400 15px "Bodoni Moda",serif;color:var(--soft)}
 .it figcaption span:last-child{font:400 12px Jost,sans-serif;font-style:normal;letter-spacing:.04em}
@@ -382,7 +382,8 @@ function card(p,w){
  const isV=p.tipus==='video'&&p.video;
  const media=isV?`<video muted loop playsinline preload="none" poster="${esc(src(p.kep))}" data-src="${esc(src(p.video))}" aria-label="${alt}"></video><span class="play" aria-hidden="true">▶</span>`
   :`<img src="${esc(src(p.kep))}" alt="${alt}" loading="lazy">`;
- return `<figure class="it rv${w?' w':''}"><button type="button" data-i="${P.indexOf(p)}" aria-label="${alt}"><div class="ph">${media}</div></button><figcaption><span>${esc(lab(p.kategoria))}</span><span>${isV?T('Videó','Video'):''}</span></figcaption></figure>`;
+ const fy={fent:'8%',kozep:'50%',lent:'88%'}[p.fokusz]||'22%';
+ return `<figure class="it rv${w?' w':''}" style="--fy:${fy}"><button type="button" data-i="${P.indexOf(p)}" aria-label="${alt}"><div class="ph">${media}</div></button><figcaption><span>${esc(lab(p.kategoria))}</span><span>${isV?T('Videó','Video'):''}</span></figcaption></figure>`;
 }
 const isVid=p=>p.tipus==='video'&&p.video;
 function list(){return filt==='video'?P.filter(isVid):P.filter(p=>!isVid(p)&&(filt==='kiemelt'?p.kiemelt:p.kategoria===filt))}
