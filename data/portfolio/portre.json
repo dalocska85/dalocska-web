@@ -1,36 +1,44 @@
 {
- "elemek": [
-  {
-   "kep": "/img/portre-szemuveg.jpg",
-   "ugyfel": "Nonplusz",
-   "kiemelt_hely": 1,
-   "fokusz": "auto",
-   "alt_hu": "Portré egy vörös hajú, szemüveges nőről",
-   "alt_en": "Portrait of a red-haired woman with glasses"
-  },
-  {
-   "kep": "/img/portre-mosoly.jpg",
-   "ugyfel": "Nonplusz",
-   "kiemelt_hely": 5,
-   "fokusz": "auto",
-   "alt_hu": "Nevető nő fekete garbóban, stúdióportré",
-   "alt_en": "Laughing woman in a black turtleneck, studio portrait"
-  },
-  {
-   "kep": "/img/portre-kapucni.jpg",
-   "ugyfel": "Nonplusz",
-   "kiemelt_hely": 11,
-   "fokusz": "auto",
-   "alt_hu": "Portré egy vörös hajú nőről mintás kabátban",
-   "alt_en": "Portrait of a red-haired woman in a patterned coat"
-  },
-  {
-   "kep": "/img/portre-joga-matrac.jpg",
-   "ugyfel": "Nonplusz",
-   "kiemelt_hely": "",
-   "fokusz": "auto",
-   "alt_hu": "Szőke nő sapkában, jógamatraccal",
-   "alt_en": "Blonde woman in a beanie with a yoga mat"
-  }
- ]
+  "elemek": [
+    {
+      "kep": "/img/Zepter Magazin 2 (31).webp",
+      "ugyfel": "ZEPTER",
+      "kiemelt_hely": null,
+      "fokusz": "kozep",
+      "alt_hu": "Fehér ruhában ülő emberek egy kék fotelen",
+      "alt_en": "People in white clothing sitting on a blue armchair"
+    },
+    {
+      "kep": "/img/portre-szemuveg.jpg",
+      "ugyfel": "Nonplusz",
+      "kiemelt_hely": 1,
+      "fokusz": "auto",
+      "alt_hu": "Portré egy vörös hajú, szemüveges nőről",
+      "alt_en": "Portrait of a red-haired woman with glasses"
+    },
+    {
+      "kep": "/img/portre-mosoly.jpg",
+      "ugyfel": "Nonplusz",
+      "kiemelt_hely": 5,
+      "fokusz": "auto",
+      "alt_hu": "Nevető nő fekete garbóban, stúdióportré",
+      "alt_en": "Laughing woman in a black turtleneck, studio portrait"
+    },
+    {
+      "kep": "/img/portre-kapucni.jpg",
+      "ugyfel": "Nonplusz",
+      "kiemelt_hely": 11,
+      "fokusz": "auto",
+      "alt_hu": "Portré egy vörös hajú nőről mintás kabátban",
+      "alt_en": "Portrait of a red-haired woman in a patterned coat"
+    },
+    {
+      "kep": "/img/portre-joga-matrac.jpg",
+      "ugyfel": "Nonplusz",
+      "kiemelt_hely": null,
+      "fokusz": "auto",
+      "alt_hu": "Szőke nő sapkában, jógamatraccal",
+      "alt_en": "Blonde woman in a beanie with a yoga mat"
+    }
+  ]
 }
