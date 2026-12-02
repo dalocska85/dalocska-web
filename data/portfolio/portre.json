@@ -1,6 +1,30 @@
 {
   "elemek": [
     {
+      "kep": "/img/Saci (19).webp",
+      "ugyfel": "Nonplusz",
+      "kiemelt_hely": null,
+      "fokusz": "auto",
+      "alt_hu": "Fekete ruhában ül egy nő az asztalnál.",
+      "alt_en": "A woman in a black dress sits at the table."
+    },
+    {
+      "kep": "/img/Edinas Paper Team (179).webp",
+      "ugyfel": "Edinas Paper",
+      "kiemelt_hely": null,
+      "fokusz": "auto",
+      "alt_hu": "Vöröses szőke hajú nő fekete ruhában",
+      "alt_en": "Reddish-blonde-haired woman in a black dress"
+    },
+    {
+      "kep": "/img/Boho-06.06 (8).webp",
+      "ugyfel": "",
+      "kiemelt_hely": null,
+      "fokusz": "fent",
+      "alt_hu": "Egy férfi kalapban ül és mosolyog",
+      "alt_en": "A man in a hat sits and smiles."
+    },
+    {
       "kep": "/img/Non hetiszett lifestyle (13).webp",
       "ugyfel": "Nonplusz",
       "kiemelt_hely": null,
