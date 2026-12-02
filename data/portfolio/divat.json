@@ -1,0 +1,76 @@
+{
+ "elemek": [
+  {
+   "kep": "/img/kimono.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": 8,
+   "fokusz": "auto",
+   "alt_hu": "Nő csíkos kimonóban, napfényben",
+   "alt_en": "Woman in a striped kimono in sunlight"
+  },
+  {
+   "kep": "/img/kabat.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": "",
+   "fokusz": "fent",
+   "alt_hu": "Lifestyle divatfotó, nő teveszín kabátban",
+   "alt_en": "Lifestyle fashion photo, woman in a camel coat"
+  },
+  {
+   "kep": "/img/nonplusz-bezs.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": "",
+   "fokusz": "fent",
+   "alt_hu": "Mosolygó nő bézs Nonplusz ruhában",
+   "alt_en": "Smiling woman in a beige Nonplusz outfit"
+  },
+  {
+   "kep": "/img/zold-kabat.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Divatfotó, nő zöld kabátban",
+   "alt_en": "Fashion photo, woman in a green coat"
+  },
+  {
+   "kep": "/img/csikos-mosoly.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Nevető nő csíkos felsőben, lifestyle fotó",
+   "alt_en": "Laughing woman in a striped top, lifestyle photo"
+  },
+  {
+   "kep": "/img/basic-pamut.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Modell narancs pólóban, divatfotó",
+   "alt_en": "Model in an orange T-shirt, fashion photo"
+  },
+  {
+   "kep": "/img/joga.jpg",
+   "ugyfel": "Petraflow",
+   "kiemelt_hely": "",
+   "fokusz": "lent",
+   "alt_hu": "Jóga lifestyle fotó",
+   "alt_en": "Yoga lifestyle photo"
+  },
+  {
+   "kep": "/img/telefonos.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Szőke nő telefonnal, zöld garbóban",
+   "alt_en": "Blonde woman with a phone in a green turtleneck"
+  },
+  {
+   "kep": "/img/zold-kabat-reszlet.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Zöld kabát részlete, divatfotó",
+   "alt_en": "Detail of a green coat, fashion photo"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "elemek": [
+  {
+   "kep": "/img/portre-szemuveg.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": 1,
+   "fokusz": "auto",
+   "alt_hu": "Portré egy vörös hajú, szemüveges nőről",
+   "alt_en": "Portrait of a red-haired woman with glasses"
+  },
+  {
+   "kep": "/img/portre-mosoly.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": 5,
+   "fokusz": "auto",
+   "alt_hu": "Nevető nő fekete garbóban, stúdióportré",
+   "alt_en": "Laughing woman in a black turtleneck, studio portrait"
+  },
+  {
+   "kep": "/img/portre-kapucni.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": 11,
+   "fokusz": "auto",
+   "alt_hu": "Portré egy vörös hajú nőről mintás kabátban",
+   "alt_en": "Portrait of a red-haired woman in a patterned coat"
+  },
+  {
+   "kep": "/img/portre-joga-matrac.jpg",
+   "ugyfel": "Nonplusz",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Szőke nő sapkában, jógamatraccal",
+   "alt_en": "Blonde woman in a beanie with a yoga mat"
+  }
+ ]
+}

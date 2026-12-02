@@ -21,75 +21,246 @@ media_libraries:
           height: 1600
 
 collections:
-  # ── 1. fül: Portfólió ──────────────────────────────────────────────
-  - name: portfolio
-    label: Portfólió
-    icon: photo_library
+  # ── Portfólió: kategóriánként külön fül ───────────────────────────
+  - name: p_portre
+    label: "Portfólió · Portré"
+    icon: face
     files:
-      - name: portfolio
-        label: Portfólió – képek és videók
-        file: data/portfolio.json
+      - name: portre
+        label: "Portfólió · Portré – képek"
+        file: data/portfolio/portre.json
         fields:
           - name: elemek
-            label: Munkák
-            label_singular: munka
+            label: Képek
+            label_singular: kép
             widget: list
-            hint: >-
-              A sorrend számít: húzással rendezd. A „Kiemelt munkák” nézetben a kiemeltnek
-              jelölt munkák ebben a sorrendben jelennek meg; a rácsban az 1., 4., 7. … helyre
-              kerülő munka kapja a nagy képhelyet.
-            summary: "{{fields.kiemelt}} · {{fields.kategoria}} · {{fields.alt_hu}}"
+            add_to_top: true
+            hint: "A sorrend számít: húzással rendezd. Ebben a sorrendben jelennek meg a(z) „Portfólió · Portré” szűrőben."
+            summary: "{{fields.ugyfel | default('–')}} · {{fields.alt_hu | truncate(55)}}"
             fields:
-              - name: tipus
-                label: "Típus (a videók csak a „Videó” szűrőben jelennek meg)"
-                widget: select
-                default: kep
-                options:
-                  - { label: Kép, value: kep }
-                  - { label: Videó (hangtalan, végtelenített), value: video }
-              - { name: kep, label: "Kép (videónál: borítókép)", widget: image }
-              - name: video
-                label: Videófájl (MP4)
-                widget: file
-                required: false
-                media_folder: /video
-                public_folder: /video
-                hint: "Csak videónál. Rövid, 5–15 mp-es MP4, lehetőleg 10 MB alatt (1080p vagy 720p). A rácsban hang nélkül, végtelenítve játszik, és csak akkor töltődik be, ha látszik."
-              - name: video_link
-                label: Teljes videó linkje (nem kötelező)
-                widget: string
-                required: false
-                hint: "YouTube- vagy Vimeo-link a teljes, hangos változathoz. Nagyításkor jelenik meg."
+              - { name: kep, label: Kép, widget: image }
               - name: ugyfel
                 label: Ügyfél / projekt neve (nem kötelező)
                 widget: string
                 required: false
-                hint: "Pl. Nonplusz, Osteria Pomodoro. Nagyításkor és a kép alatt jelenik meg. Ha üres, csak a kategória látszik."
-              - name: kategoria
-                label: "Kategória (videónál nem számít)"
-                widget: select
-                options:
-                  - { label: Portré, value: portre }
-                  - { label: Lifestyle, value: divat }
-                  - { label: Brand, value: brand }
-                  - { label: Gasztro & Hospitality, value: gasztro }
-                  - { label: Events, value: event }
+                hint: "Pl. Nonplusz, Osteria Pomodoro. A kép alatt és nagyításkor jelenik meg."
+              - name: kiemelt_hely
+                label: "Kiemelt munkák – hányadik helyen? (üresen hagyva nem kiemelt)"
+                widget: number
+                value_type: int
+                min: 1
+                required: false
+                hint: "1 = a „Kiemelt munkák” nézet első képe. A rácsban az 1., 4., 7. … hely kapja a nagy képhelyet."
               - name: fokusz
                 label: Kivágás fókusza
                 widget: select
                 default: auto
                 required: false
-                hint: "Ha a rácsban levágja a fejet vagy a lényeget, állítsd „Fent”-re. Automatikus: a kép felső harmada marad látható."
+                hint: "Ha a rácsban levágja a fejet vagy a lényeget, állítsd „Fent”-re."
                 options:
                   - { label: Automatikus, value: auto }
                   - { label: "Fent (arc, fej)", value: fent }
                   - { label: Közép, value: kozep }
                   - { label: Lent, value: lent }
-              - { name: kiemelt, label: "Kiemelt munka (csak képeknél: megjelenik a „Kiemelt munkák” nézetben)", widget: boolean, default: false }
               - { name: alt_hu, label: "Képleírás magyarul (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string }
               - { name: alt_en, label: Képleírás angolul, widget: string, required: false }
-
-  # ── 2. fül: Kiemelt partnerek ──────────────────────────────────────
+  - name: p_divat
+    label: "Portfólió · Lifestyle"
+    icon: checkroom
+    files:
+      - name: divat
+        label: "Portfólió · Lifestyle – képek"
+        file: data/portfolio/divat.json
+        fields:
+          - name: elemek
+            label: Képek
+            label_singular: kép
+            widget: list
+            add_to_top: true
+            hint: "A sorrend számít: húzással rendezd. Ebben a sorrendben jelennek meg a(z) „Portfólió · Lifestyle” szűrőben."
+            summary: "{{fields.ugyfel | default('–')}} · {{fields.alt_hu | truncate(55)}}"
+            fields:
+              - { name: kep, label: Kép, widget: image }
+              - name: ugyfel
+                label: Ügyfél / projekt neve (nem kötelező)
+                widget: string
+                required: false
+                hint: "Pl. Nonplusz, Osteria Pomodoro. A kép alatt és nagyításkor jelenik meg."
+              - name: kiemelt_hely
+                label: "Kiemelt munkák – hányadik helyen? (üresen hagyva nem kiemelt)"
+                widget: number
+                value_type: int
+                min: 1
+                required: false
+                hint: "1 = a „Kiemelt munkák” nézet első képe. A rácsban az 1., 4., 7. … hely kapja a nagy képhelyet."
+              - name: fokusz
+                label: Kivágás fókusza
+                widget: select
+                default: auto
+                required: false
+                hint: "Ha a rácsban levágja a fejet vagy a lényeget, állítsd „Fent”-re."
+                options:
+                  - { label: Automatikus, value: auto }
+                  - { label: "Fent (arc, fej)", value: fent }
+                  - { label: Közép, value: kozep }
+                  - { label: Lent, value: lent }
+              - { name: alt_hu, label: "Képleírás magyarul (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string }
+              - { name: alt_en, label: Képleírás angolul, widget: string, required: false }
+  - name: p_brand
+    label: "Portfólió · Brand"
+    icon: storefront
+    files:
+      - name: brand
+        label: "Portfólió · Brand – képek"
+        file: data/portfolio/brand.json
+        fields:
+          - name: elemek
+            label: Képek
+            label_singular: kép
+            widget: list
+            add_to_top: true
+            hint: "A sorrend számít: húzással rendezd. Ebben a sorrendben jelennek meg a(z) „Portfólió · Brand” szűrőben."
+            summary: "{{fields.ugyfel | default('–')}} · {{fields.alt_hu | truncate(55)}}"
+            fields:
+              - { name: kep, label: Kép, widget: image }
+              - name: ugyfel
+                label: Ügyfél / projekt neve (nem kötelező)
+                widget: string
+                required: false
+                hint: "Pl. Nonplusz, Osteria Pomodoro. A kép alatt és nagyításkor jelenik meg."
+              - name: kiemelt_hely
+                label: "Kiemelt munkák – hányadik helyen? (üresen hagyva nem kiemelt)"
+                widget: number
+                value_type: int
+                min: 1
+                required: false
+                hint: "1 = a „Kiemelt munkák” nézet első képe. A rácsban az 1., 4., 7. … hely kapja a nagy képhelyet."
+              - name: fokusz
+                label: Kivágás fókusza
+                widget: select
+                default: auto
+                required: false
+                hint: "Ha a rácsban levágja a fejet vagy a lényeget, állítsd „Fent”-re."
+                options:
+                  - { label: Automatikus, value: auto }
+                  - { label: "Fent (arc, fej)", value: fent }
+                  - { label: Közép, value: kozep }
+                  - { label: Lent, value: lent }
+              - { name: alt_hu, label: "Képleírás magyarul (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string }
+              - { name: alt_en, label: Képleírás angolul, widget: string, required: false }
+  - name: p_gasztro
+    label: "Portfólió · Gasztro & Hospitality"
+    icon: restaurant
+    files:
+      - name: gasztro
+        label: "Portfólió · Gasztro & Hospitality – képek"
+        file: data/portfolio/gasztro.json
+        fields:
+          - name: elemek
+            label: Képek
+            label_singular: kép
+            widget: list
+            add_to_top: true
+            hint: "A sorrend számít: húzással rendezd. Ebben a sorrendben jelennek meg a(z) „Portfólió · Gasztro & Hospitality” szűrőben."
+            summary: "{{fields.ugyfel | default('–')}} · {{fields.alt_hu | truncate(55)}}"
+            fields:
+              - { name: kep, label: Kép, widget: image }
+              - name: ugyfel
+                label: Ügyfél / projekt neve (nem kötelező)
+                widget: string
+                required: false
+                hint: "Pl. Nonplusz, Osteria Pomodoro. A kép alatt és nagyításkor jelenik meg."
+              - name: kiemelt_hely
+                label: "Kiemelt munkák – hányadik helyen? (üresen hagyva nem kiemelt)"
+                widget: number
+                value_type: int
+                min: 1
+                required: false
+                hint: "1 = a „Kiemelt munkák” nézet első képe. A rácsban az 1., 4., 7. … hely kapja a nagy képhelyet."
+              - name: fokusz
+                label: Kivágás fókusza
+                widget: select
+                default: auto
+                required: false
+                hint: "Ha a rácsban levágja a fejet vagy a lényeget, állítsd „Fent”-re."
+                options:
+                  - { label: Automatikus, value: auto }
+                  - { label: "Fent (arc, fej)", value: fent }
+                  - { label: Közép, value: kozep }
+                  - { label: Lent, value: lent }
+              - { name: alt_hu, label: "Képleírás magyarul (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string }
+              - { name: alt_en, label: Képleírás angolul, widget: string, required: false }
+  - name: p_event
+    label: "Portfólió · Events"
+    icon: celebration
+    files:
+      - name: event
+        label: "Portfólió · Events – képek"
+        file: data/portfolio/event.json
+        fields:
+          - name: elemek
+            label: Képek
+            label_singular: kép
+            widget: list
+            add_to_top: true
+            hint: "A sorrend számít: húzással rendezd. Ebben a sorrendben jelennek meg a(z) „Portfólió · Events” szűrőben."
+            summary: "{{fields.ugyfel | default('–')}} · {{fields.alt_hu | truncate(55)}}"
+            fields:
+              - { name: kep, label: Kép, widget: image }
+              - name: ugyfel
+                label: Ügyfél / projekt neve (nem kötelező)
+                widget: string
+                required: false
+                hint: "Pl. Nonplusz, Osteria Pomodoro. A kép alatt és nagyításkor jelenik meg."
+              - name: kiemelt_hely
+                label: "Kiemelt munkák – hányadik helyen? (üresen hagyva nem kiemelt)"
+                widget: number
+                value_type: int
+                min: 1
+                required: false
+                hint: "1 = a „Kiemelt munkák” nézet első képe. A rácsban az 1., 4., 7. … hely kapja a nagy képhelyet."
+              - name: fokusz
+                label: Kivágás fókusza
+                widget: select
+                default: auto
+                required: false
+                hint: "Ha a rácsban levágja a fejet vagy a lényeget, állítsd „Fent”-re."
+                options:
+                  - { label: Automatikus, value: auto }
+                  - { label: "Fent (arc, fej)", value: fent }
+                  - { label: Közép, value: kozep }
+                  - { label: Lent, value: lent }
+              - { name: alt_hu, label: "Képleírás magyarul (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string }
+              - { name: alt_en, label: Képleírás angolul, widget: string, required: false }
+  - name: p_video
+    label: "Portfólió · Videók"
+    icon: movie
+    files:
+      - name: video
+        label: "Portfólió · Videók"
+        file: data/portfolio/video.json
+        fields:
+          - name: elemek
+            label: Videók
+            label_singular: videó
+            widget: list
+            add_to_top: true
+            hint: "Ezek csak a „Videó” szűrőben jelennek meg, hangtalanul, végtelenítve."
+            summary: "{{fields.ugyfel | default('–')}} · {{fields.alt_hu | truncate(55)}}"
+            fields:
+              - name: video
+                label: Videófájl (MP4)
+                widget: file
+                media_folder: /video
+                public_folder: /video
+                hint: "Rövid, 5–15 mp-es MP4, lehetőleg 10 MB alatt (1080p vagy 720p), hang nélkül."
+              - { name: kep, label: Borítókép (amíg a videó betölt), widget: image }
+              - { name: video_link, label: "Teljes videó linkje (YouTube/Vimeo, nem kötelező)", widget: string, required: false }
+              - { name: ugyfel, label: Ügyfél / projekt neve (nem kötelező), widget: string, required: false }
+              - { name: alt_hu, label: Rövid leírás magyarul, widget: string }
+              - { name: alt_en, label: Rövid leírás angolul, widget: string, required: false }
+  - divider: true
+  # ── Kiemelt partnerek ──────────────────────────────────────
   - name: partnerek
     label: Kiemelt partnerek
     icon: handshake

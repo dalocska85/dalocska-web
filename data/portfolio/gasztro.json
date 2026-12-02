@@ -1,0 +1,124 @@
+{
+ "elemek": [
+  {
+   "kep": "/img/vibe-terem.jpg",
+   "ugyfel": "VIBE",
+   "kiemelt_hely": 2,
+   "fokusz": "auto",
+   "alt_hu": "Napfényes étterembelső narancs fotelekkel",
+   "alt_en": "Sunlit restaurant interior with orange armchairs"
+  },
+  {
+   "kep": "/img/hilda-sef.jpg",
+   "ugyfel": "Hilda",
+   "kiemelt_hely": 4,
+   "fokusz": "auto",
+   "alt_hu": "Séf tálal a konyhán",
+   "alt_en": "Chef plating a dish in the kitchen"
+  },
+  {
+   "kep": "/img/trattoria-homlokzat.jpg",
+   "ugyfel": "Trattoria Pomo d'Oro",
+   "kiemelt_hely": 6,
+   "fokusz": "auto",
+   "alt_hu": "A Pomo d'Oro étterem kivilágított homlokzata este",
+   "alt_en": "Illuminated facade of the Pomo d'Oro restaurant at night"
+  },
+  {
+   "kep": "/img/vibe-koktel.jpg",
+   "ugyfel": "VIBE",
+   "kiemelt_hely": 10,
+   "fokusz": "auto",
+   "alt_hu": "Koktél a bárpulton, aranyló csillár alatt",
+   "alt_en": "Cocktail on the bar under a golden chandelier"
+  },
+  {
+   "kep": "/img/hilda-bar.jpg",
+   "ugyfel": "Hilda",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Bárpult függőlámpákkal egy budapesti étteremben",
+   "alt_en": "Bar counter with pendant lights in a Budapest restaurant"
+  },
+  {
+   "kep": "/img/kucsmagomba.jpg",
+   "ugyfel": "Trattoria Pomodoro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Séf tálal egy kucsmagombás fogást",
+   "alt_en": "Chef plating a morel mushroom dish"
+  },
+  {
+   "kep": "/img/vibe-teritek.jpg",
+   "ugyfel": "VIBE",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Megterített asztal napfényben, bordó szalvétával",
+   "alt_en": "Table set in sunlight with burgundy napkins"
+  },
+  {
+   "kep": "/img/koktel.jpg",
+   "ugyfel": "Boho Bar",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Koktélok egy bárpulton",
+   "alt_en": "Cocktails on a bar counter"
+  },
+  {
+   "kep": "/img/vibe-belso.jpg",
+   "ugyfel": "VIBE",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Modern étterembelső ívelt fényekkel",
+   "alt_en": "Modern restaurant interior with curved lights"
+  },
+  {
+   "kep": "/img/osteria-gnocchi.jpg",
+   "ugyfel": "Osteria Pomodoro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Gnocchi tányéron az Osteria Pomodoróban",
+   "alt_en": "Gnocchi on a plate at Osteria Pomodoro"
+  },
+  {
+   "kep": "/img/vibe-szojaszosz.jpg",
+   "ugyfel": "VIBE",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Szójaszósz öntése egy étteremben",
+   "alt_en": "Pouring soy sauce in a restaurant"
+  },
+  {
+   "kep": "/img/zenobia.jpg",
+   "ugyfel": "Zenobia",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Étel a Zenobia étteremben",
+   "alt_en": "A dish at Zenobia restaurant"
+  },
+  {
+   "kep": "/img/garnelas.jpg",
+   "ugyfel": "Pizzabar Pomo d'Oro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Garnélás fogás tányéron",
+   "alt_en": "Prawn dish on a plate"
+  },
+  {
+   "kep": "/img/desszertek.jpg",
+   "ugyfel": "Pizzabar Pomo d'Oro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Desszertek egy olasz étteremben",
+   "alt_en": "Desserts in an Italian restaurant"
+  },
+  {
+   "kep": "/img/pisztacia.jpg",
+   "ugyfel": "Pizzabar Pomo d'Oro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Pisztácia hullik egy pizzára",
+   "alt_en": "Pistachios falling onto a pizza"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "elemek": [
+  {
+   "kep": "/img/gresham-pava-kezek.jpg",
+   "ugyfel": "Edinas Paper × Four Seasons Gresham Palace",
+   "kiemelt_hely": 3,
+   "fokusz": "auto",
+   "alt_hu": "Papír páva installáció készítése a Four Seasons Gresham Palace-ban",
+   "alt_en": "Hands assembling a paper peacock installation at Four Seasons Gresham Palace"
+  },
+  {
+   "kep": "/img/edinas-muhely.jpg",
+   "ugyfel": "Edinas Paper",
+   "kiemelt_hely": 7,
+   "fokusz": "auto",
+   "alt_hu": "Edinas Paper alkotó munka közben a műhelyben",
+   "alt_en": "Edinas Paper artist at work in her studio"
+  },
+  {
+   "kep": "/img/edinas-halak.jpg",
+   "ugyfel": "Edinas Paper",
+   "kiemelt_hely": 12,
+   "fokusz": "auto",
+   "alt_hu": "Arany papír zodiákus-részlet, halak jegy",
+   "alt_en": "Golden paper zodiac detail, Pisces"
+  },
+  {
+   "kep": "/img/gresham-pava.jpg",
+   "ugyfel": "Edinas Paper × Four Seasons Gresham Palace",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Kék-arany papír páva installáció budapesti épületekkel",
+   "alt_en": "Blue and gold paper peacock installation with Budapest buildings"
+  },
+  {
+   "kep": "/img/edinas-montblanc.jpg",
+   "ugyfel": "Edinas Paper",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Montblanc papírmakett készítése csipesszel",
+   "alt_en": "Assembling a Montblanc paper model with tweezers"
+  },
+  {
+   "kep": "/img/edinas-arany-gyuru.jpg",
+   "ugyfel": "Edinas Paper",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Arany papírgyűrűk részlete",
+   "alt_en": "Detail of golden paper rings"
+  },
+  {
+   "kep": "/img/edinas-kezek.jpg",
+   "ugyfel": "Edinas Paper",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Papírmakett készítése, kezek közelről",
+   "alt_en": "Close-up of hands making a paper model"
+  },
+  {
+   "kep": "/img/dekor.jpg",
+   "ugyfel": "Edinas Paper",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Narancs-arany papírdekoráció",
+   "alt_en": "Orange and gold paper decoration"
+  }
+ ]
+}

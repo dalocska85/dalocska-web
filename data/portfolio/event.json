@@ -1,0 +1,60 @@
+{
+ "elemek": [
+  {
+   "kep": "/img/borvacsora-pult.jpg",
+   "ugyfel": "Osteria Pomodoro",
+   "kiemelt_hely": 9,
+   "fokusz": "auto",
+   "alt_hu": "Házigazda beszél egy borvacsorán az Osteria Pomodoróban",
+   "alt_en": "Host speaking at a wine dinner at Osteria Pomodoro"
+  },
+  {
+   "kep": "/img/borvacsora-terem.jpg",
+   "ugyfel": "Osteria Pomodoro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Vendégek egy borvacsorán, boltíves pincében",
+   "alt_en": "Guests at a wine dinner in a vaulted cellar"
+  },
+  {
+   "kep": "/img/borfesztival-mosoly.jpg",
+   "ugyfel": "Osteria Pomodoro x Borfesztivál",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Mosolygó borász egy borfesztiválon",
+   "alt_en": "Smiling winemaker at a wine festival"
+  },
+  {
+   "kep": "/img/casa-pomodoro-pult.jpg",
+   "ugyfel": "Casa Pomodoro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Házigazda a bárpultnál egy olasz étteremben",
+   "alt_en": "Host at the bar of an Italian restaurant"
+  },
+  {
+   "kep": "/img/borvacsora-tanyer.jpg",
+   "ugyfel": "Osteria Pomodoro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Fogás egy borvacsorán",
+   "alt_en": "A course served at a wine dinner"
+  },
+  {
+   "kep": "/img/borfesztival-pizza.jpg",
+   "ugyfel": "Trattoria Pomo d'Oro x Borfesztivál",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Pizzasütés kemencében egy borfesztiválon",
+   "alt_en": "Baking pizza in a wood-fired oven at a wine festival"
+  },
+  {
+   "kep": "/img/bor.jpg",
+   "ugyfel": "Casa Pomo d'Oro",
+   "kiemelt_hely": "",
+   "fokusz": "auto",
+   "alt_hu": "Borospohár egy vacsorán",
+   "alt_en": "Wine glass at a dinner"
+  }
+ ]
+}
