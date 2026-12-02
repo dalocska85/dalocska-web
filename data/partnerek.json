@@ -1,80 +1,80 @@
 {
-  "partnerek": [
-    {
-      "nev": "Four Seasons Gresham Palace",
-      "logo": ""
-    },
-    {
-      "nev": "Zenobia",
-      "logo": ""
-    },
-    {
-      "nev": "Trattoria Pomo d'Oro",
-      "logo": ""
-    },
-    {
-      "nev": "Osteria Pomo d'Oro",
-      "logo": ""
-    },
-    {
-      "nev": "Pizzabar Pomo d'Oro",
-      "logo": ""
-    },
-    {
-      "nev": "Boho Bar",
-      "logo": ""
-    },
-    {
-      "nev": "Esetleg Bisztró",
-      "logo": ""
-    },
-    {
-      "nev": "Nonplusz",
-      "logo": ""
-    },
-    {
-      "nev": "Edinas Paper",
-      "logo": ""
-    },
-    {
-      "nev": "Himalája Jóga Tradíció",
-      "logo": ""
-    },
-    {
-      "nev": "Emporium",
-      "logo": ""
-    },
-    {
-      "nev": "Infinity Skybar Budapest",
-      "logo": ""
-    },
-    {
-      "nev": "Balatonberény Panoráma Teatrum",
-      "logo": ""
-    },
-    {
-      "nev": "WAMP",
-      "logo": ""
-    },
-    {
-      "nev": "Hilda Budapest",
-      "logo": ""
-    },
-    {
-      "nev": "Teátrum Bisztró",
-      "logo": ""
-    },
-    {
-      "nev": "VIKTORIAVARGA",
-      "logo": ""
-    },
-    {
-      "nev": "The Suitcompany",
-      "logo": ""
-    },
-    {
-      "nev": "ZEPTER",
-      "logo": ""
-    }
-  ]
+ "partnerek": [
+  {
+   "nev": "Four Seasons Gresham Palace",
+   "logo": ""
+  },
+  {
+   "nev": "Zenobia",
+   "logo": ""
+  },
+  {
+   "nev": "Trattoria Pomo d'Oro",
+   "logo": ""
+  },
+  {
+   "nev": "Osteria Pomo d'Oro",
+   "logo": ""
+  },
+  {
+   "nev": "Pizzabar Pomo d'Oro",
+   "logo": ""
+  },
+  {
+   "nev": "Boho Bar",
+   "logo": ""
+  },
+  {
+   "nev": "Esetleg Bisztró",
+   "logo": ""
+  },
+  {
+   "nev": "Nonplusz",
+   "logo": ""
+  },
+  {
+   "nev": "Edinas Paper",
+   "logo": ""
+  },
+  {
+   "nev": "Himalája Jóga Tradíció",
+   "logo": ""
+  },
+  {
+   "nev": "Emporium",
+   "logo": ""
+  },
+  {
+   "nev": "Infinity Skybar Budapest",
+   "logo": ""
+  },
+  {
+   "nev": "Balatonberény Panoráma Teatrum",
+   "logo": ""
+  },
+  {
+   "nev": "WAMP",
+   "logo": ""
+  },
+  {
+   "nev": "Hilda Budapest",
+   "logo": ""
+  },
+  {
+   "nev": "Teátrum Bisztró",
+   "logo": ""
+  },
+  {
+   "nev": "VIKTORIAVARGA",
+   "logo": ""
+  },
+  {
+   "nev": "The Suitcompany",
+   "logo": ""
+  },
+  {
+   "nev": "ZEPTER",
+   "logo": ""
+  }
+ ]
 }
