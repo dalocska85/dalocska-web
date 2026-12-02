@@ -1,0 +1,23 @@
+{
+ "nyitokepek": [
+  {
+   "kep": "/img/kimono.jpg",
+   "kategoria": "divat"
+  },
+  {
+   "kep": "/img/portre-szemuveg.jpg",
+   "kategoria": "portre"
+  },
+  {
+   "kep": "/img/kucsmagomba.jpg",
+   "kategoria": "gasztro"
+  }
+ ],
+ "szolgaltatas_kepek": {
+  "portre": "/img/portre-kapucni.jpg",
+  "brand": "/img/edinas-muhely.jpg",
+  "gasztro": "/img/vibe-terem.jpg",
+  "event": "/img/borvacsora-pult.jpg"
+ },
+ "rolam_kep": "/img/rolam.jpg"
+}

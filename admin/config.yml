@@ -1,5 +1,5 @@
-# Szerkesztőfelület beállításai (Sveltia CMS)
-# Belépés: dalocska.hu/admin → „Sign in with Token” (GitHub-kulccsal)
+# Dalocska weboldal – szerkesztőfelület (Sveltia CMS)
+# Belépés: dalocska.hu/admin → „Bejelentkezés hozzáférési tokennel”
 backend:
   name: github
   repo: dalocska85/dalocska-web
@@ -7,6 +7,7 @@ backend:
 
 media_folder: img
 public_folder: /img
+locale: hu
 
 # Feltöltéskor a képeket automatikusan webre kicsinyíti (max. 1600 px, WebP)
 media_libraries:
@@ -19,28 +20,216 @@ media_libraries:
           width: 1600
           height: 1600
 
-locale: hu
-
 collections:
-  - name: oldal
-    label: Weboldal
+  # ── 1. fül: Portfólió ──────────────────────────────────────────────
+  - name: portfolio
+    label: Portfólió
+    icon: photo_library
     files:
-      - name: tartalom
-        label: Képek, szövegek és referenciák
-        file: data/tartalom.json
+      - name: portfolio
+        label: Portfólió – képek és videók
+        file: data/portfolio.json
+        fields:
+          - name: elemek
+            label: Munkák
+            label_singular: munka
+            widget: list
+            hint: >-
+              A sorrend számít: húzással rendezd. A „Kiemelt munkák” nézetben a kiemeltnek
+              jelölt munkák ebben a sorrendben jelennek meg; a rácsban az 1., 4., 7. … helyre
+              kerülő munka kapja a nagy képhelyet.
+            summary: "{{fields.kiemelt}} · {{fields.kategoria}} · {{fields.alt_hu}}"
+            fields:
+              - name: tipus
+                label: "Típus (a videók csak a „Videó” szűrőben jelennek meg)"
+                widget: select
+                default: kep
+                options:
+                  - { label: Kép, value: kep }
+                  - { label: Videó (hangtalan, végtelenített), value: video }
+              - { name: kep, label: "Kép (videónál: borítókép)", widget: image }
+              - name: video
+                label: Videófájl (MP4)
+                widget: file
+                required: false
+                media_folder: /video
+                public_folder: /video
+                hint: "Csak videónál. Rövid, 5–15 mp-es MP4, lehetőleg 10 MB alatt (1080p vagy 720p). A rácsban hang nélkül, végtelenítve játszik, és csak akkor töltődik be, ha látszik."
+              - name: video_link
+                label: Teljes videó linkje (nem kötelező)
+                widget: string
+                required: false
+                hint: "YouTube- vagy Vimeo-link a teljes, hangos változathoz. Nagyításkor jelenik meg."
+              - name: kategoria
+                label: "Kategória (videónál nem számít)"
+                widget: select
+                options:
+                  - { label: Portré, value: portre }
+                  - { label: Lifestyle, value: divat }
+                  - { label: Brand, value: brand }
+                  - { label: Gasztro & Hospitality, value: gasztro }
+                  - { label: Events, value: event }
+              - { name: kiemelt, label: "Kiemelt munka (csak képeknél: megjelenik a „Kiemelt munkák” nézetben)", widget: boolean, default: false }
+              - { name: alt_hu, label: "Képleírás magyarul (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string }
+              - { name: alt_en, label: Képleírás angolul, widget: string, required: false }
+
+  # ── 2. fül: Kiemelt partnerek ──────────────────────────────────────
+  - name: partnerek
+    label: Kiemelt partnerek
+    icon: handshake
+    files:
+      - name: partnerek
+        label: Akikkel dolgoztam
+        file: data/partnerek.json
+        fields:
+          - name: partnerek
+            label: Partnerek
+            label_singular: partner
+            widget: list
+            summary: "{{fields.nev}}"
+            fields:
+              - { name: nev, label: Név, widget: string }
+              - { name: logo, label: "Logó (nem kötelező – ha van, a név helyett ez jelenik meg)", widget: image, required: false }
+
+  # ── 3. fül: Szövegek ───────────────────────────────────────────────
+  - name: szovegek
+    label: Szövegek
+    icon: edit_note
+    files:
+      - name: szovegek
+        label: Az oldal szövegei (magyar és angol)
+        file: data/szovegek.json
+        fields:
+          - name: szovegek
+            label: Szövegek
+            widget: object
+            hint: "A *csillagok közé* írt szó dőlt lesz. Felsorolásnál soronként egy tétel."
+            fields:
+              - name: hero_h1
+                label: "Nyitó – kis felirat (a Google-nek legfontosabb mondat, pl. „Portré, brand és gasztro fotós Budapesten”)"
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: hero_cim
+                label: Nyitó – nagy szlogen
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: bemutatkozas_1
+                label: Bemutatkozás – 1. bekezdés
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: bemutatkozas_2
+                label: Bemutatkozás – 2. bekezdés
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: szolg_bevezeto
+                label: Szolgáltatások – bevezető mondat
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: portre_cim
+                label: Portré – cím
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: portre_szoveg
+                label: Portré – leírás
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: brand_cim
+                label: Lifestyle & Brand – cím
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: brand_szoveg
+                label: Lifestyle & Brand – leírás
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: brand_lista
+                label: Lifestyle & Brand – címkék (soronként egy)
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: gasztro_cim
+                label: Gasztro – cím
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: gasztro_szoveg
+                label: Gasztro – leírás
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: gasztro_lista
+                label: Gasztro – címkék (soronként egy)
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: event_cim
+                label: Events – cím
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: event_szoveg
+                label: Events – leírás
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: video_cim
+                label: Videó szekció – cím
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: video_szoveg
+                label: Videó szekció – leírás
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: video_lista
+                label: Videó szekció – címkék (soronként egy)
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: rolam_cim
+                label: Rólam – cím
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: rolam_idezet
+                label: Rólam – kiemelt mondat
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: rolam_1
+                label: Rólam – 1. bekezdés
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: rolam_2
+                label: Rólam – 2. bekezdés
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: rolam_3
+                label: Rólam – 3. bekezdés
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: kapcsolat_cim
+                label: Kapcsolat – cím
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+              - name: kapcsolat_szoveg
+                label: Kapcsolat – szöveg
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: text }, { name: en, label: Angol, widget: text, required: false }]
+              - name: helyszin
+                label: Kapcsolat – helyszín
+                widget: object
+                fields: [{ name: hu, label: Magyar, widget: string }, { name: en, label: Angol, widget: string, required: false }]
+
+  # ── 4. fül: Oldal képei ────────────────────────────────────────────
+  - name: oldalkepek
+    label: Oldal képei
+    icon: image
+    files:
+      - name: oldalkepek
+        label: Nyitóképek, szolgáltatások, Rólam
+        file: data/oldalkepek.json
         fields:
           - name: nyitokepek
-            label: Nyitóképek (a legelső 3 kép)
+            label: Nyitóképek (pontosan 3, a középső a legnagyobb)
             label_singular: nyitókép
-            hint: "Pontosan 3 kép kell. A középső a legnagyobb. A kategória a kép alatti kis felirat."
             widget: list
             min: 3
             max: 3
-            summary: "{{fields.kategoria}} – {{fields.kep}}"
+            summary: "{{fields.kategoria}}"
             fields:
               - { name: kep, label: Kép, widget: image }
               - name: kategoria
-                label: Felirat (kategória)
+                label: Felirat a kép alatt
                 widget: select
                 options:
                   - { label: Portré, value: portre }
@@ -56,197 +245,23 @@ collections:
               - { name: brand, label: Lifestyle & Brand, widget: image }
               - { name: gasztro, label: Gasztro & Hospitality, widget: image }
               - { name: event, label: Events, widget: image }
-              - { name: video, label: Videó & Social Content, widget: image }
           - { name: rolam_kep, label: „Rólam” kép, widget: image }
-          - name: galeria
-            label: Portfólió képei
-            label_singular: kép
-            hint: "A sorrend számít: az első 12 kép jelenik meg először. Húzással rendezheted."
-            widget: list
-            summary: "{{fields.kategoria}} – {{fields.kep}}"
-            fields:
-              - { name: kep, label: Kép, widget: image }
-              - { name: leiras, label: "Képleírás (Google-nek, pl. „Séf tálal egy étteremben”)", widget: string, required: false }
-              - name: kategoria
-                label: Kategória
-                widget: select
-                options:
-                  - { label: Portré, value: portre }
-                  - { label: Lifestyle, value: divat }
-                  - { label: Brand, value: brand }
-                  - { label: Gasztro & Hospitality, value: gasztro }
-                  - { label: Events, value: event }
-          - name: ugyfelek
-            label: Akikkel dolgoztam
-            label_singular: ügyfél
-            widget: list
-            summary: "{{fields.nev}}"
-            fields:
-              - { name: nev, label: Név, widget: string }
-              - { name: logo, label: Logó (nem kötelező), widget: image, required: false, hint: "Ha van logó, a név helyett az jelenik meg." }
-          - name: szovegek
-            label: Szövegek (magyar és angol)
-            widget: object
-            fields:
-              - name: hero_alcim
-                label: "Nyitó – kis felirat a cím fölött"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: hero_cim
-                label: "Nyitó – főcím (a *csillagok közé* írt szó dőlt lesz)"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: hero_szoveg
-                label: "Nyitó – bevezető szöveg"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: bemutatkozas_1
-                label: "Bemutatkozás – 1. bekezdés"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: bemutatkozas_2
-                label: "Bemutatkozás – 2. bekezdés"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: szolg_bevezeto
-                label: "Szolgáltatások – bevezető mondat"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: portre_cim
-                label: "Portré – cím"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: portre_szoveg
-                label: "Portré – leírás"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: brand_cim
-                label: "Lifestyle & Brand – cím"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: brand_szoveg
-                label: "Lifestyle & Brand – leírás"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: brand_lista
-                label: "Lifestyle & Brand – felsorolás (soronként egy)"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: gasztro_cim
-                label: "Gasztro – cím"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: gasztro_szoveg
-                label: "Gasztro – leírás"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: gasztro_lista
-                label: "Gasztro – felsorolás (soronként egy)"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: event_cim
-                label: "Events – cím"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: event_szoveg
-                label: "Events – leírás"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: video_cim
-                label: "Videó – cím"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: video_szoveg
-                label: "Videó – leírás"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: video_lista
-                label: "Videó – felsorolás (soronként egy)"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: rolam_cim
-                label: "Rólam – cím"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: rolam_idezet
-                label: "Rólam – kiemelt mondat"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: rolam_1
-                label: "Rólam – 1. bekezdés"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: rolam_2
-                label: "Rólam – 2. bekezdés"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: rolam_3
-                label: "Rólam – 3. bekezdés"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: kapcsolat_cim
-                label: "Kapcsolat – cím"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
-              - name: kapcsolat_szoveg
-                label: "Kapcsolat – szöveg"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: text }
-                  - { name: en, label: Angol, widget: text, required: false }
-              - name: helyszin
-                label: "Kapcsolat – helyszín"
-                widget: object
-                fields:
-                  - { name: hu, label: Magyar, widget: string }
-                  - { name: en, label: Angol, widget: string, required: false }
+
+  # ── 5. fül: Videó szekció ──────────────────────────────────────────
+  - name: video
+    label: Videó szekció
+    icon: movie
+    files:
+      - name: video
+        label: Kiemelt videó (a sötét videós blokkban)
+        file: data/video.json
+        fields:
+          - name: video
+            label: Videófájl (MP4, hangtalanul végtelenítve játszik)
+            widget: file
+            required: false
+            media_folder: /video
+            public_folder: /video
+            hint: "Rövid, 10–20 mp-es bemutató, lehetőleg 15 MB alatt, 16:9 arányban."
+          - { name: kep, label: Borítókép (amíg a videó betölt), widget: image }
+          - { name: link, label: "Teljes film linkje (YouTube/Vimeo, nem kötelező)", widget: string, required: false }
