@@ -18,9 +18,11 @@
 <meta property="og:locale" content="hu_HU">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://dalocska.hu/#business", "name": "Dalocska Photography", "alternateName": ["Kiss Lenke Dalocska", "Kiss Lenke fotós"], "description": "Portré, lifestyle és brand, gasztro- és hospitality fotózás, rendezvényfotózás és videós tartalomkészítés Budapesten és országosan.", "url": "https://dalocska.hu/", "inLanguage": "hu", "image": "https://dalocska.hu/img/og.jpg", "email": "hello@dalocska.hu", "address": {"@type": "PostalAddress", "addressLocality": "Budapest", "addressCountry": "HU"}, "areaServed": [{"@type": "City", "name": "Budapest"}, {"@type": "AdministrativeArea", "name": "Pest megye"}, {"@type": "Country", "name": "Magyarország"}], "founder": {"@type": "Person", "name": "Kiss Lenke Dalocska", "jobTitle": "Fotós", "sameAs": ["https://www.instagram.com/dalocskagraphy/", "https://www.facebook.com/dalocska/", "https://www.tiktok.com/@dalocskagraphy"]}, "sameAs": ["https://www.instagram.com/dalocskagraphy/", "https://www.facebook.com/dalocska/", "https://www.tiktok.com/@dalocskagraphy"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Szolgáltatások", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Portréfotózás", "areaServed": "Budapest"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lifestyle és brand fotózás", "areaServed": "Budapest"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gasztro- és hospitality fotózás", "areaServed": "Budapest"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Rendezvényfotózás", "areaServed": "Budapest"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Videó és social media tartalom", "areaServed": "Budapest"}}]}, "knowsLanguage": ["hu", "en"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@300;400;500&display=swap&subset=latin-ext" rel="stylesheet">
+<link rel="preload" href="/fonts/bodoni-moda.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="/fonts/jost.woff" as="font" type="font/woff" crossorigin>
+<style>@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda.woff) format("woff");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-italic.woff) format("woff");font-weight:400 600;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(/fonts/jost.woff) format("woff");font-weight:300 500;font-style:normal;font-display:swap}</style>
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 /* VOICE: csendes, elegáns, sok levegő – prémium fotós magazin
    IDEA: nyomtatott magazin: nagy, aszimmetrikus képoldalak, finom képaláírások
@@ -129,6 +131,14 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .sv .tags{font-size:14px;color:var(--ink);margin:0}
 .sv .tags span+span::before{content:" · ";color:var(--acc)}
 
+.proc{padding-top:0}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,48px);border-top:1px solid var(--line)}
+.steps li{padding-top:28px}
+.steps .no{font:italic 500 20px "Bodoni Moda",serif;color:var(--acc)}
+.steps h3{font-size:clamp(22px,2vw,26px);margin:10px 0 12px}
+.steps p{margin:0;color:var(--soft);font-size:16px}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.steps{grid-template-columns:1fr;gap:0}.steps li{padding:22px 0;border-bottom:1px solid var(--line)}}
 .dark{background:var(--deep);color:var(--deepink)}
 .vid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
 .vid .label{color:#c2a084}
@@ -290,6 +300,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:6px 22px}
   </div>
  </div>
 </section>
+
 
 <section class="band dark" id="video">
  <div class="wrap vid">
