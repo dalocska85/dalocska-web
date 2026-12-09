@@ -123,6 +123,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,6vw,88px) clamp(28px,5vw,80px)}
 .sv{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(18px,2.4vw,32px);align-items:start}
 .sv .ph{aspect-ratio:3/4;overflow:hidden}
+.sv .ph img{object-position:50% 22%}
 .sv h3{margin:6px 0 14px}
 .sv p{margin:0 0 12px;color:var(--soft);font-size:16px}
 .sv .tags{font-size:14px;color:var(--ink);margin:0}
@@ -149,6 +150,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .contact dt{color:var(--soft);font-size:13px;margin-top:16px}
 .contact dd{margin:2px 0 0}
 form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.hp{position:absolute!important;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
 label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--soft)}
 label.full{grid-column:1/-1}
 input,select,textarea{font:300 16px Jost,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid color-mix(in srgb,var(--ink) 35%,transparent);padding:10px 2px;min-height:46px;border-radius:0}
@@ -336,6 +338,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     </select></label>
    <label><span>Preferred date (optional)</span><input name="idopont"></label>
    <label class="full"><span>Tell me about your idea</span><textarea name="uzenet" required></textarea></label>
+   <div class="hp" aria-hidden="true"><label>Website<input name="weboldal_cim" type="text" tabindex="-1" autocomplete="off"></label></div>
    <div><button class="btn solid" type="submit">Send message</button></div>
    <p class="sent" id="sent" hidden></p>
   </form>
@@ -441,9 +444,13 @@ PC.forEach(c=>{PD[c]=FB.portfolio[c]});portfolio();
 Promise.all(PC.map(c=>get('portfolio/'+c+'.json').then(d=>{PD[c]=d}).catch(()=>{}))).then(portfolio);
 
 /* űrlap */
+const T0=Date.now();
 const form=document.getElementById('form'),sent=document.getElementById('sent');
 const msg=(hu,en)=>{sent.hidden=false;sent.textContent=T(hu,en)};
 form.addEventListener('submit',async e=>{e.preventDefault();
+ const ok=()=>{form.reset();msg('Köszönöm, megkaptam az üzeneted! Hamarosan jelentkezem.','Thank you, your message has arrived! I will get back to you soon.')};
+ if(form.elements.weboldal_cim.value.trim()){ok();return}
+ if(Date.now()-T0<4000){msg('Egy pillanat – próbáld újra pár másodperc múlva.','One moment – please try again in a few seconds.');return}
  if(!/dalocska\.hu$|pages\.dev$/.test(location.hostname)){msg('Ez még előnézet – az élő oldalon innen érkezik meg az üzenet.','Preview only – on the live site this form delivers your message.');return}
  const f=Object.fromEntries(new FormData(form));const SV={portre:'Portré',brand:'Lifestyle & Brand',gasztro:'Gasztro & Hospitality',event:'Events',video:'Videó & Social Content',egyeb:'Valami más'};const sv=SV[f.szolgaltatas]||f.szolgaltatas;
  const d={access_key:FORM_KEY,subject:'Új ajánlatkérés: '+f.nev+' – '+sv,from_name:'dalocska.hu',replyto:f.email,'Név':f.nev,'E-mail':f.email,'Szolgáltatás':sv,'Tervezett időpont':f.idopont||'–','Üzenet':f.uzenet,'Nyelv':L==='en'?'angol':'magyar'};
